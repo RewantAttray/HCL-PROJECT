@@ -35,4 +35,4 @@ Outputs generated:
    @sql/schema.sql
    ```
 3. Import `dim_customer`, `dim_date`, `dim_rfm_segment`, `fact_transactions`, and `fact_customer_rfm` (or load via Oracle SQL Developer CSV Import / SQL*Loader).
-4. Run `@sql/data_quality.sql` and `@sql/analysis_queries.sql` (applying the inline Oracle notes such as `FETCH FIRST 25 ROWS ONLY` in Q6 and `TRUNC(MAX(invoice_timestamp))` for date difference in Oracle: `TO_DATE('2025-12-31','YYYY-MM-DD') - TRUNC(MAX(invoice_timestamp))`).
+4. Run `@sql/data_quality.sql` and `@sql/oracle_analysis_queries.sql` (pure Oracle 19c/21c XE syntax using `NVL`, `FETCH FIRST 25 ROWS ONLY`, and `DENSE_RANK`). If computing Recency directly inside Oracle from `fact_transactions`, use `TO_DATE('2025-12-31','YYYY-MM-DD') - TRUNC(CAST(MAX(invoice_timestamp) AS DATE))`.
