@@ -1,0 +1,7 @@
+Segment,CustomerCount,CustomerSharePct,TotalRevenue,RevenueSharePct,AvgRecency,AvgFrequency,AvgMonetary
+Champions,142,16.71,476176.86,45.77,15.82,8.04,3353.36
+Loyal Customers,183,21.53,237228.01,22.8,31.89,4.43,1296.33
+Potential Loyalists,37,4.35,18627.18,1.79,33.62,2.0,503.44
+New / Single-Order Customers,140,16.47,29964.42,2.88,24.17,1.0,214.03
+At Risk,185,21.76,242329.15,23.29,155.35,4.14,1309.89
+Hibernating / Lost,163,19.18,36078.16,3.47,251.93,1.35,221.34

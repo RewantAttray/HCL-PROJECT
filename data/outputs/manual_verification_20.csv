@@ -1,0 +1,21 @@
+CustomerID,Country,LastPurchaseDate,Recency,Frequency,GrossMonetary,RefundAmount,RefundCount,Monetary,IsSingleOrder,R_Score,F_Score,M_Score,RFM_Code,RFM_Total,Segment
+10001,Germany,2025-12-14,17,6,3075.64,144.0,1,2931.64,0,4,4,5,445,13,Champions
+10002,United Kingdom,2025-12-15,16,7,3574.87,0.0,0,3574.87,0,5,5,5,555,15,Champions
+10003,United Kingdom,2025-12-18,13,9,3956.11,0.0,0,3956.11,0,5,5,5,555,15,Champions
+10009,United Kingdom,2025-11-26,35,6,3639.42,0.0,0,3639.42,0,3,4,5,345,12,Loyal Customers
+10011,France,2025-12-26,5,10,4648.1,126.0,1,4522.1,0,5,5,5,555,15,Champions
+10013,Spain,2025-11-25,36,10,3565.73,0.0,0,3565.73,0,3,5,5,355,13,Loyal Customers
+10018,United Kingdom,2025-10-25,67,12,6034.59,183.25,2,5851.34,0,2,5,5,255,12,At Risk
+10032,United Kingdom,2025-10-04,88,6,1858.68,0.0,0,1858.68,0,2,4,4,244,10,At Risk
+10281,United Kingdom,2025-12-29,2,2,225.98,0.0,0,225.98,0,5,2,2,522,9,Potential Loyalists
+10286,Germany,2025-11-13,48,2,442.48,0.0,0,442.48,0,3,2,2,322,7,Potential Loyalists
+10287,United Kingdom,2025-10-28,64,2,411.92,0.0,0,411.92,0,2,2,2,222,6,Hibernating / Lost
+10291,India,2025-10-15,77,2,369.25,0.0,0,369.25,0,2,2,2,222,6,Hibernating / Lost
+10451,United Kingdom,2025-11-29,32,1,114.21,0.0,0,114.21,1,4,1,1,411,6,New / Single-Order Customers
+10452,United Kingdom,2025-11-23,38,1,194.0,0.0,0,194.0,1,3,1,1,311,5,New / Single-Order Customers
+10834,United Kingdom,2025-02-01,333,1,197.99,0.0,0,197.99,1,1,1,1,111,3,Hibernating / Lost
+10838,Netherlands,2025-02-08,326,1,256.25,0.0,0,256.25,1,1,1,2,112,4,Hibernating / Lost
+10839,France,2025-01-16,349,1,86.97,0.0,0,86.97,1,1,1,1,111,3,Hibernating / Lost
+10841,France,2025-10-29,63,2,112.0,0.0,0,112.0,0,2,2,1,221,5,Hibernating / Lost
+10842,Germany,2025-10-29,63,2,112.0,0.0,0,112.0,0,2,2,1,221,5,Hibernating / Lost
+10843,United Kingdom,2025-10-29,63,2,112.0,0.0,0,112.0,0,2,2,1,221,5,Hibernating / Lost
