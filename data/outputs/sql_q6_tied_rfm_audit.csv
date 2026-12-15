@@ -1,0 +1,26 @@
+rfm_code,segment_name,customers_sharing_code,avg_recency,avg_frequency,cohort_net_revenue,cohort_value_rank
+111,Hibernating / Lost,66,283.38,1.0,7834.97,60
+555,Champions,58,7.05,9.52,258073.7,1
+234,At Risk,48,147.79,3.77,69239.43,27
+112,Hibernating / Lost,37,291.19,1.0,12167.06,57
+455,Champions,34,24.5,8.5,117725.86,2
+233,At Risk,34,126.76,3.38,27600.41,35
+433,Loyal Customers,32,23.41,3.47,24898.44,22
+411,New / Single-Order Customers,30,24.7,1.0,3344.04,53
+122,Hibernating / Lost,28,260.93,2.0,9487.81,54
+244,At Risk,27,149.81,5.11,41863.37,21
+511,New / Single-Order Customers,26,8.46,1.0,2887.75,47
+311,New / Single-Order Customers,25,39.8,1.0,2914.18,55
+333,Loyal Customers,23,49.22,3.65,19099.43,28
+533,Loyal Customers,20,7.9,3.55,16307.82,17
+512,New / Single-Order Customers,20,7.8,1.0,6164.17,38
+312,New / Single-Order Customers,18,39.67,1.0,5916.68,50
+344,Loyal Customers,16,47.38,5.5,25701.0,15
+355,Loyal Customers,15,42.8,7.93,45975.9,5
+345,Loyal Customers,14,43.29,5.71,37611.36,9
+444,Champions,14,25.64,5.64,21635.21,11
+323,Potential Loyalists,14,48.0,2.0,9298.91,36
+334,Loyal Customers,13,48.62,3.92,17609.43,23
+545,Champions,12,12.17,6.0,30006.54,3
+434,Loyal Customers,12,24.58,4.0,15781.76,18
+412,New / Single-Order Customers,12,25.08,1.0,3707.96,44

@@ -1,0 +1,7 @@
+segment_id,segment_name,customer_count,customer_share_pct,total_net_revenue,revenue_share_pct,avg_recency_days,avg_frequency_orders,avg_net_monetary
+1,Champions,142,16.71,476176.86,45.77,15.82,8.04,3353.36
+2,Loyal Customers,183,21.53,237228.01,22.8,31.89,4.43,1296.33
+3,Potential Loyalists,37,4.35,18627.18,1.79,33.62,2.0,503.44
+4,New / Single-Order Customers,140,16.47,29964.42,2.88,24.17,1.0,214.03
+5,At Risk,185,21.76,242329.15,23.29,155.35,4.14,1309.89
+6,Hibernating / Lost,163,19.18,36078.16,3.47,251.93,1.35,221.34

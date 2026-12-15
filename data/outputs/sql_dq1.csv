@@ -1,0 +1,6 @@
+table_name,row_count
+dim_customer,850
+dim_date,356
+dim_rfm_segment,6
+fact_transactions,8054
+fact_customer_rfm,850

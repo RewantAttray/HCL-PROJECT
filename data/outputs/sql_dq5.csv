@@ -1,0 +1,3 @@
+transaction_type,line_count,invoice_count,customer_count,total_amount
+PURCHASE,7894,3153,850,1049643.22
+REFUND,160,160,141,-9239.44

@@ -1,0 +1,7 @@
+segment_name,customer_count,customers_with_refunds,gross_revenue,refund_amount,net_revenue,refund_rate_pct
+Champions,142,45,480189.59,4012.73,476176.86,0.84
+Loyal Customers,183,38,239540.45,2312.44,237228.01,0.97
+Potential Loyalists,37,4,18774.91,147.73,18627.18,0.79
+New / Single-Order Customers,140,11,30428.63,464.21,29964.42,1.53
+At Risk,185,28,244116.51,1787.36,242329.15,0.73
+Hibernating / Lost,163,15,36593.13,514.97,36078.16,1.41
