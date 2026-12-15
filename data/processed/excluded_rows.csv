@@ -1,0 +1,571 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,exclusion_reason
+502576,SKU104,Laptop Cooling Stand,1,2025-12-12 18:47:00,24.75,10520,United Kingdom,Exact duplicate row
+500727,SKU109,Portable SSD 500GB,8,2025-07-06 09:01:00,72.0,10074.0,France,Exact duplicate row
+502995,SKU107,HD Webcam 1080p,4,2025-07-17 14:23:00,36.25,10731,India,Exact duplicate row
+500764,SKU103,USB-C Multiport Hub,5,2025-07-30 09:56:00,28.0,10078,United Kingdom,Exact duplicate row
+503228,SKU112,Bluetooth Travel Speaker,1,2025-04-20 17:21:00,48.0,10837,United Kingdom,Exact duplicate row
+501131,SKU107,HD Webcam 1080p,6,2025-05-27 10:20:00,36.25,10122,United Kingdom,Exact duplicate row
+503065,SKU104,Laptop Cooling Stand,4,2025-01-23 18:17:00,24.75,10749,United Kingdom,Exact duplicate row
+502509,SKU111,Braided USB-C Cable 2m,1,2025-11-26 14:53:00,9.99,10453,United Kingdom,Exact duplicate row
+500148,SKU105,Noise Cancelling Earbuds,2,2025-08-11 14:26:00,42.0,10006,United Kingdom,Exact duplicate row
+503077,SKU110,Desk LED Light Bar,5,2025-02-18 09:57:00,31.0,10753,United Kingdom,Exact duplicate row
+501871,SKU106,27-Inch Monitor Arm,3,2025-06-16 11:17:00,65.0,10256,Spain,Exact duplicate row
+500325,SKU109,Portable SSD 500GB,8,2025-11-14 13:56:00,72.0,10026,Germany,Exact duplicate row
+501365,SKU101,Wireless Optical Mouse,1,2025-10-02 18:39:00,14.99,10164,France,Exact duplicate row
+502343,SKU107,HD Webcam 1080p,3,2025-08-12 12:31:00,36.25,10397,United Kingdom,Exact duplicate row
+501118,SKU104,Laptop Cooling Stand,5,2025-05-03 12:57:00,24.75,10119,Germany,Exact duplicate row
+500484,SKU111,Braided USB-C Cable 2m,6,2025-07-11 12:06:00,9.99,10045,Germany,Exact duplicate row
+501520,SKU109,Portable SSD 500GB,6,2025-08-26 14:31:00,72.0,10193,United Kingdom,Exact duplicate row
+500304,SKU105,Noise Cancelling Earbuds,6,2025-11-06 10:55:00,42.0,10024,United Kingdom,Exact duplicate row
+501919,SKU106,27-Inch Monitor Arm,2,2025-12-20 15:03:00,65.0,10266,United Kingdom,Exact duplicate row
+500277,SKU107,HD Webcam 1080p,5,2025-07-11 16:03:00,36.25,10021,France,Exact duplicate row
+500506,SKU110,Desk LED Light Bar,7,2025-10-01 16:45:00,31.0,10048,United Kingdom,Exact duplicate row
+502950,SKU103,USB-C Multiport Hub,3,2025-05-12 16:42:00,28.0,10718, united kingdom ,Exact duplicate row
+502673,SKU112,Bluetooth Travel Speaker,3,2025-02-01 15:35:00,48.0,10617,Spain,Exact duplicate row
+501641,SKU106,27-Inch Monitor Arm,1,2025-08-10 12:35:00,65.0,10214,UK,Exact duplicate row
+502152,SKU112,Bluetooth Travel Speaker,4,2025-10-25 13:52:00,48.0,10331,Germany,Exact duplicate row
+503149,SKU104,Laptop Cooling Stand,3,2025-01-19 10:44:00,24.75,10787,Germany,Exact duplicate row
+500531,SKU104,Laptop Cooling Stand,3,2025-12-20 14:50:00,24.75,10052, united kingdom ,Exact duplicate row
+502164,SKU111,  braided usb-c cable 2m ,2,2025-11-15 12:47:00,9.99,10336,Germany,Exact duplicate row
+500779,SKU103,USB-C Multiport Hub,6,2025-09-25 10:11:00,28.0,10079,United Kingdom,Exact duplicate row
+503086,SKU108,Ergonomic Wrist Rest,5,2025-07-30 12:50:00,12.5,10755,United Kingdom,Exact duplicate row
+502730,SKU106,27-Inch Monitor Arm,3,2025-03-10 11:12:00,65.0,10664,Germany,Exact duplicate row
+500198,SKU109,Portable SSD 500GB,3,2025-09-20 10:28:00,72.0,10011,France,Exact duplicate row
+502773,SKU110,Desk LED Light Bar,5,2025-01-22 13:43:00,31.0,10674,United Kingdom,Exact duplicate row
+500254,SKU103,USB-C Multiport Hub,5,2025-07-25 11:48:00,28.0,10018,United Kingdom,Exact duplicate row
+500817,SKU111,Braided USB-C Cable 2m,3,2025-10-04 09:36:00,9.99,10084,United Kingdom,Exact duplicate row
+501179,SKU101,Wireless Optical Mouse,6,2025-06-19 17:49:00,14.99,10131,United Kingdom,Exact duplicate row
+501341,SKU106,27-Inch Monitor Arm,2,2025-10-22 16:08:00,65.0,10160,Germany,Exact duplicate row
+500128,SKU111,Braided USB-C Cable 2m,5,2025-09-02 10:29:00,9.99,10004,France,Exact duplicate row
+501679,SKU102,Mechanical Keyboard RGB,4,2025-10-19 16:00:00,54.5,10221,Germany,Exact duplicate row
+501173,SKU111,Braided USB-C Cable 2m,4,2025-08-23 14:10:00,9.99,10130,United Kingdom,Exact duplicate row
+500671,SKU104,Laptop Cooling Stand,7,2025-09-11 13:56:00,24.75,10068,France,Exact duplicate row
+500481,SKU102,Mechanical Keyboard RGB,4,2025-09-16 13:43:00,54.5,10045, germany ,Exact duplicate row
+501166,SKU111,Braided USB-C Cable 2m,1,2025-09-24 17:44:00,9.99,10128,Germany,Exact duplicate row
+502706,SKU108,Ergonomic Wrist Rest,2,2025-05-08 09:46:00,12.5,10650,United Kingdom,Exact duplicate row
+502331,SKU103,USB-C Multiport Hub,1,2025-09-09 16:59:00,28.0,10393,France,Exact duplicate row
+502839,SKU104,Laptop Cooling Stand,4,2025-04-18 15:37:00,24.75,10690,United Kingdom,Exact duplicate row
+501886,SKU111,Braided USB-C Cable 2m,4,2025-07-08 16:34:00,9.99,10259,United Kingdom,Exact duplicate row
+502325,SKU106,27-Inch Monitor Arm,1,2025-10-09 13:58:00,65.0,10391,United Kingdom,Exact duplicate row
+500760,SKU110,Desk LED Light Bar,5,2025-12-30 10:28:00,31.0,10078,United Kingdom,Exact duplicate row
+500219,SKU108,Ergonomic Wrist Rest,4,2025-08-12 14:54:00,12.5,10014,Spain,Exact duplicate row
+502329,SKU110,Desk LED Light Bar,3,2025-08-18 18:22:00,31.0,10392,United Kingdom,Exact duplicate row
+500597,SKU111,Braided USB-C Cable 2m,4,2025-10-03 09:41:00,9.99,10059,United Kingdom,Exact duplicate row
+501102,SKU102,Mechanical Keyboard RGB,3,2025-07-01 13:45:00,54.5,10117,United Kingdom,Exact duplicate row
+501801,SKU107,HD Webcam 1080p,3,2025-12-10 10:41:00,36.25,10244,United Kingdom,Exact duplicate row
+500690,SKU102,Mechanical Keyboard RGB,7,2025-12-24 15:14:00,54.5,10070,Spain,Exact duplicate row
+500715,SKU107,HD Webcam 1080p,5,2025-11-28 16:23:00,36.25,10072.0,Spain,Exact duplicate row
+502828,SKU103,USB-C Multiport Hub,3,2025-03-14 17:35:00,28.0,10687,India,Exact duplicate row
+502912,SKU103,USB-C Multiport Hub,2,2025-02-08 15:52:00,28.0,10709, united kingdom ,Exact duplicate row
+502994,SKU111,Braided USB-C Cable 2m,2,2025-07-10 17:27:00,9.99,10731,India,Exact duplicate row
+502347,SKU106,27-Inch Monitor Arm,1,2025-10-14 10:19:00,65.0,10399,United Kingdom,Exact duplicate row
+502178,SKU109,Portable SSD 500GB,1,2025-08-22 09:36:00,72.0,10341,United Kingdom,Exact duplicate row
+500119,SKU110,Desk LED Light Bar,5,2025-08-08 17:02:00,31.0,10003,United Kingdom,Exact duplicate row
+C500435,SKU107,HD Webcam 1080p,-3,2025-08-09 09:10:00,36.25,10040,India,Exact duplicate row
+502549,SKU112,Bluetooth Travel Speaker,1,2025-12-26 12:31:00,48.0,10493,United Kingdom,Exact duplicate row
+500112,SKU112,Bluetooth Travel Speaker,6,2025-09-10 16:13:00,48.0,10002,United Kingdom,Exact duplicate row
+501342,SKU109,Portable SSD 500GB,2,2025-07-04 14:00:00,72.0,10160,Germany,Exact duplicate row
+501158,SKU104,Laptop Cooling Stand,5,2025-08-09 10:17:00,24.75,10127.0,Netherlands,Exact duplicate row
+500921,SKU103,USB-C Multiport Hub,7,2025-07-26 11:24:00,28.0,10095,United Kingdom,Exact duplicate row
+500605,SKU105,Noise Cancelling Earbuds,8,2025-10-30 10:46:00,42.0,10060,United Kingdom,Exact duplicate row
+502864,SKU102,Mechanical Keyboard RGB,4,2025-05-16 15:31:00,54.5,10696,India,Exact duplicate row
+501064,SKU110,Desk LED Light Bar,2,2025-12-23 18:31:00,31.0,10110,United Kingdom,Exact duplicate row
+500835,SKU102,Mechanical Keyboard RGB,6,2025-09-28 10:14:00,54.5,10085,United Kingdom,Exact duplicate row
+500641,SKU101,Wireless Optical Mouse,4,2025-08-13 12:02:00,14.99,10063,Netherlands,Exact duplicate row
+502324,SKU106,27-Inch Monitor Arm,2,2025-08-27 10:16:00,65.0,10390,United Kingdom,Exact duplicate row
+500946,SKU102,Mechanical Keyboard RGB,5,2025-11-18 18:16:00,54.5,10097,United Kingdom,Exact duplicate row
+502375,SKU110,Desk LED Light Bar,3,2025-09-24 13:25:00,31.0,10407,Netherlands,Exact duplicate row
+500207,SKU104,Laptop Cooling Stand,2,2025-08-07 12:02:00,24.75,10013,Spain,Exact duplicate row
+502126,SKU105,Noise Cancelling Earbuds,1,2025-10-12 14:55:00,42.0,10322,Germany,Exact duplicate row
+501055,SKU104,Laptop Cooling Stand,6,2025-10-29 11:04:00,24.75,10109,Germany,Exact duplicate row
+501112,SKU111,Braided USB-C Cable 2m,6,2025-05-26 09:41:00,9.99,10119,Germany,Exact duplicate row
+500662,SKU105,Noise Cancelling Earbuds,5,2025-12-14 11:07:00,42.0,10067,United Kingdom,Exact duplicate row
+502369,SKU106,27-Inch Monitor Arm,1,2025-09-04 13:39:00,65.0,10406,United Kingdom,Exact duplicate row
+501592,SKU108,Ergonomic Wrist Rest,6,2025-04-12 10:34:00,12.5,10205,United Kingdom,Exact duplicate row
+502292,SKU101,Wireless Optical Mouse,3,2025-12-24 17:06:00,14.99,10379,India,Exact duplicate row
+502874,SKU109,Portable SSD 500GB,4,2025-06-19 11:16:00,72.0,10699,United Kingdom,Exact duplicate row
+502623,SKU106,27-Inch Monitor Arm,1,2025-11-20 15:11:00,65.0,10567,United Kingdom,Exact duplicate row
+500980,SKU108,Ergonomic Wrist Rest,4,2025-09-09 15:03:00,12.5,10101,Netherlands,Exact duplicate row
+502927,SKU102,Mechanical Keyboard RGB,2,2025-02-20 13:16:00,54.5,10713,United Kingdom,Exact duplicate row
+502077,SKU103,USB-C Multiport Hub,1,2025-10-14 14:53:00,28.0,10307,United Kingdom,Exact duplicate row
+502834,SKU105,Noise Cancelling Earbuds,5,2025-05-30 16:05:00,42.0,10689,United Kingdom,Exact duplicate row
+503001,SKU105,Noise Cancelling Earbuds,5,2025-06-05 12:03:00,42.0,10732,France,Exact duplicate row
+500634,SKU109,Portable SSD 500GB,5,2025-09-25 15:30:00,72.0,10063,Netherlands,Exact duplicate row
+502969,SKU101,Wireless Optical Mouse,5,2025-05-01 15:04:00,14.99,10724,United Kingdom,Exact duplicate row
+502611,SKU111,Braided USB-C Cable 2m,3,2025-12-29 18:44:00,9.99,10555,India,Exact duplicate row
+500932,SKU104,Laptop Cooling Stand,6,2025-10-13 12:15:00,24.75,10096, united kingdom ,Exact duplicate row
+502425,SKU108,Ergonomic Wrist Rest,2,2025-10-10 16:38:00,12.5,10424,United Kingdom,Exact duplicate row
+C501929,SKU112,Bluetooth Travel Speaker,-2,2025-04-12 13:18:00,48.0,10267,Germany,Exact duplicate row
+502856,SKU101,Wireless Optical Mouse,4,2025-07-23 09:56:00,14.99,10694,France,Exact duplicate row
+500942,SKU106,27-Inch Monitor Arm,8,2025-12-11 10:18:00,65.0,10097,United Kingdom,Exact duplicate row
+501277,SKU102,Mechanical Keyboard RGB,2,2025-10-02 18:34:00,54.5,10149,United Kingdom,Exact duplicate row
+501887,SKU109,Portable SSD 500GB,5,2025-05-01 11:15:00,72.0,10259,United Kingdom,Exact duplicate row
+502362,SKU112,Bluetooth Travel Speaker,2,2025-10-08 11:53:00,48.0,10403,United Kingdom,Exact duplicate row
+500647,SKU107,HD Webcam 1080p,3,2025-07-01 12:01:00,36.25,10064,United Kingdom,Exact duplicate row
+500968,SKU108,Ergonomic Wrist Rest,6,2025-11-21 10:37:00,12.5,10100,United Kingdom,Exact duplicate row
+500725,SKU107,HD Webcam 1080p,6,2025-12-27 09:22:00,36.25,10073,Netherlands,Exact duplicate row
+500474,SKU108,Ergonomic Wrist Rest,5,2025-07-04 13:22:00,12.5,10044,Germany,Exact duplicate row
+500714,SKU105,Noise Cancelling Earbuds,7,2025-08-01 13:25:00,42.0,10072,Spain,Exact duplicate row
+500913,SKU105,Noise Cancelling Earbuds,8,2025-09-17 12:48:00,42.0,10094, germany ,Exact duplicate row
+500905,SKU108,  ergonomic wrist rest ,3,2025-08-22 10:58:00,12.5,10093,United Kingdom,Exact duplicate row
+502974,SKU103,USB-C Multiport Hub,5,2025-05-06 11:23:00,28.0,10725,United kingdom,Exact duplicate row
+502987,SKU108,Ergonomic Wrist Rest,2,2025-03-02 11:01:00,12.5,10729,United Kingdom,Exact duplicate row
+500834,SKU112,Bluetooth Travel Speaker,3,2025-09-15 09:04:00,48.0,10085,United Kingdom,Exact duplicate row
+500504,SKU102,Mechanical Keyboard RGB,5,2025-11-11 18:49:00,54.5,10048,United Kingdom,Exact duplicate row
+500395,SKU107,HD Webcam 1080p,3,2025-07-28 09:18:00,36.25,10035,Germany,Exact duplicate row
+503010,SKU109,Portable SSD 500GB,3,2025-07-31 09:11:00,72.0,10734,Germany,Exact duplicate row
+503004,SKU108,Ergonomic Wrist Rest,3,2025-03-03 15:01:00,12.5,10733,United Kingdom,Exact duplicate row
+503196,SKU109,Portable SSD 500GB,3,2025-03-19 18:40:00,72.0,10818,United Kingdom,Exact duplicate row
+500582,SKU107,HD Webcam 1080p,3,2025-07-19 16:24:00,36.25,10057,Germany,Exact duplicate row
+500806,SKU111,Braided USB-C Cable 2m,3,2025-09-23 17:04:00,9.99,10082,United Kingdom,Exact duplicate row
+502364,SKU108,Ergonomic Wrist Rest,3,2025-09-27 17:43:00,12.5,10404,Netherlands,Exact duplicate row
+500830,SKU104,Laptop Cooling Stand,4,2025-11-01 14:12:00,24.75,10085,United Kingdom,Exact duplicate row
+500968,SKU112,Bluetooth Travel Speaker,2,2025-11-21 10:37:00,48.0,10100,United Kingdom,Exact duplicate row
+502693,SKU106,27-Inch Monitor Arm,3,2025-02-01 14:47:00,65.0,10637,United Kingdom,Exact duplicate row
+502092,SKU108,Ergonomic Wrist Rest,3,2025-12-13 16:40:00,12.5,10312,United Kingdom,Exact duplicate row
+502331,SKU109,  portable ssd 500gb ,3,2025-09-09 16:59:00,72.0,10393,France,Exact duplicate row
+502393,SKU106,27-Inch Monitor Arm,2,2025-10-25 18:05:00,65.0,10414,United Kingdom,Exact duplicate row
+501691,SKU107,  hd webcam 1080p ,4,2025-10-27 10:13:00,36.25,10223,India,Exact duplicate row
+501453,SKU110,Desk LED Light Bar,1,2025-07-07 15:24:00,31.0,10180,France,Exact duplicate row
+501389,SKU105,Noise Cancelling Earbuds,6,2025-05-12 10:20:00,42.0,10168,United Kingdom,Exact duplicate row
+502300,SKU108,Ergonomic Wrist Rest,1,2025-12-02 16:58:00,12.5,10382,India,Exact duplicate row
+502562,SKU103,USB-C Multiport Hub,3,2025-11-29 09:41:00,28.0,10506,United Kingdom,Exact duplicate row
+501625,SKU111,Braided USB-C Cable 2m,1,2025-04-08 09:16:00,9.99,10211,United Kingdom,Exact duplicate row
+500380,SKU111,Braided USB-C Cable 2m,3,2025-08-09 18:18:00,9.99,10033,India,Exact duplicate row
+500828,SKU105,Noise Cancelling Earbuds,5,2025-12-11 09:19:00,42.0,10085,United Kingdom,Exact duplicate row
+502703,SKU105,Noise Cancelling Earbuds,1,2025-05-19 17:16:00,42.0,10647,United Kingdom,Exact duplicate row
+502149,SKU110,Desk LED Light Bar,1,2025-10-10 15:31:00,31.0,10329,United Kingdom,Exact duplicate row
+501562,SKU102,Mechanical Keyboard RGB,4,2025-10-09 12:16:00,54.5,10200,United Kingdom,Exact duplicate row
+503102,SKU102,Mechanical Keyboard RGB,3,2025-05-01 15:34:00,54.5,10758,France,Exact duplicate row
+500375,SKU108,Ergonomic Wrist Rest,7,2025-07-25 17:42:00,12.5,10032,United Kingdom,Exact duplicate row
+502841,SKU103,  usb-c multiport hub ,4,2025-06-11 15:42:00,28.0,10690,United Kingdom,Exact duplicate row
+502694,SKU106,27-Inch Monitor Arm,1,2025-02-20 18:04:00,65.0,10638,United Kingdom,Exact duplicate row
+503127,SKU103,USB-C Multiport Hub,1,2025-03-23 16:36:00,28.0,10773,United Kingdom,Exact duplicate row
+501677,SKU110,Desk LED Light Bar,6,2025-10-17 13:50:00,31.0,10220, united kingdom ,Exact duplicate row
+500537,SKU103,USB-C Multiport Hub,6,2025-07-18 10:21:00,28.0,10052,United Kingdom,Exact duplicate row
+501586,SKU110,Desk LED Light Bar,6,2025-10-21 14:21:00,31.0,10204,Germany,Exact duplicate row
+502962,SKU112,Bluetooth Travel Speaker,4,2025-07-24 14:08:00,48.0,10722,United Kingdom,Exact duplicate row
+501008,SKU104,Laptop Cooling Stand,5,2025-08-31 18:05:00,24.75,10104,Netherlands,Exact duplicate row
+500458,SKU104,Laptop Cooling Stand,3,2025-10-26 15:10:00,24.75,10043,Netherlands,Exact duplicate row
+502986,SKU102,Mechanical Keyboard RGB,4,2025-03-04 14:30:00,54.5,10728,UK,Exact duplicate row
+503107,SKU107,HD Webcam 1080p,5,2025-05-15 11:53:00,36.25,10760,France,Exact duplicate row
+501312,SKU104,Laptop Cooling Stand,1,2025-08-12 11:31:00,24.75,10154,United Kingdom,Exact duplicate row
+C502203,SKU103,USB-C Multiport Hub,-1,2025-08-31 11:58:00,28.0,10349,United Kingdom,Exact duplicate row
+500226,SKU106,27-Inch Monitor Arm,3,2025-11-04 09:22:00,65.0,10015,France,Exact duplicate row
+501458,SKU102,Mechanical Keyboard RGB,5,2025-07-30 10:16:00,54.5,10181,France,Exact duplicate row
+501979,SKU105,Noise Cancelling Earbuds,3,2025-04-13 15:48:00,42.0,10277,United Kingdom,Exact duplicate row
+503117,SKU101,Wireless Optical Mouse,2,2025-04-22 13:24:00,14.99,10765,Germany,Exact duplicate row
+501793,SKU107,HD Webcam 1080p,4,2025-08-01 09:23:00,36.25,10242, united kingdom ,Exact duplicate row
+500314,SKU103,USB-C Multiport Hub,8,2025-12-04 15:49:00,28.0,10025,Germany,Exact duplicate row
+502763,SKU107,HD Webcam 1080p,2,2025-04-19 16:20:00,36.25,10672,United Kingdom,Exact duplicate row
+501971,SKU102,Mechanical Keyboard RGB,3,2025-07-17 12:31:00,54.5,10276,United Kingdom,Exact duplicate row
+503153,SKU103,USB-C Multiport Hub,3,2025-03-15 13:58:00,28.0,10790,Germany,Exact duplicate row
+501016,SKU106,27-Inch Monitor Arm,6,2025-08-25 13:57:00,65.0,10105,United Kingdom,Exact duplicate row
+501951,SKU112,Bluetooth Travel Speaker,1,2025-04-30 13:33:00,48.0,10272,Netherlands,Exact duplicate row
+502841,SKU108,Ergonomic Wrist Rest,3,2025-06-11 15:42:00,12.5,10690,United Kingdom,Exact duplicate row
+C501693,SKU105,Noise Cancelling Earbuds,-2,2025-07-28 18:37:00,42.0,10224,United Kingdom,Exact duplicate row
+503238,SKU103,USB-C Multiport Hub,2,2025-04-12 20:00:00,28.0,10843,United Kingdom,Exact duplicate row
+501382,SKU111,Braided USB-C Cable 2m,3,2025-10-24 11:58:00,9.99,10167.0,India,Exact duplicate row
+502248,SKU101,Wireless Optical Mouse,1,2025-09-10 17:27:00,14.99,10364,United Kingdom,Exact duplicate row
+501606,SKU102,Mechanical Keyboard RGB,4,2025-05-19 18:03:00,54.5,10208,United Kingdom,Exact duplicate row
+502426,SKU103,USB-C Multiport Hub,4,2025-11-08 10:20:00,28.0,10424,United Kingdom,Exact duplicate row
+502176,SKU110,Desk LED Light Bar,4,2025-08-18 14:16:00,31.0,10340,Spain,Exact duplicate row
+500999,SKU107,HD Webcam 1080p,6,2025-10-01 17:17:00,36.25,10103,France,Exact duplicate row
+502964,SKU101,Wireless Optical Mouse,3,2025-02-04 10:18:00,14.99,10722,United Kingdom,Exact duplicate row
+501352,SKU106,27-Inch Monitor Arm,1,2025-06-27 12:17:00,65.0,10162,India,Exact duplicate row
+502582,SKU109,Portable SSD 500GB,3,2025-11-22 16:40:00,72.0,10526,Netherlands,Exact duplicate row
+502249,SKU104,Laptop Cooling Stand,2,2025-12-08 16:50:00,24.75,10364,United Kingdom,Exact duplicate row
+500280,SKU106,27-Inch Monitor Arm,7,2025-11-22 17:20:00,65.0,10021,France,Exact duplicate row
+500559,SKU111,Braided USB-C Cable 2m,4,2025-07-07 12:44:00,9.99,10055,Germany,Exact duplicate row
+500404,SKU105,Noise Cancelling Earbuds,7,2025-09-16 13:29:00,42.0,10036,United Kingdom,Exact duplicate row
+503069,SKU106,27-Inch Monitor Arm,5,2025-03-04 09:34:00,65.0,10751, germany ,Exact duplicate row
+503313,SKU108,Ergonomic Wrist Rest,1,2025-06-20 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503391,SKU105,Noise Cancelling Earbuds,1,2025-05-31 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503454,SKU101,Wireless Optical Mouse,2,2025-11-09 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503445,SKU103,USB-C Multiport Hub,2,2025-08-19 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503509,SKU106,27-Inch Monitor Arm,2,2025-03-08 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503416,SKU110,Desk LED Light Bar,1,2025-05-15 09:00:00,31.0,,India,Missing CustomerID
+503311,SKU105,Noise Cancelling Earbuds,1,2025-09-04 09:00:00,42.0,,India,Missing CustomerID
+503432,SKU112,Bluetooth Travel Speaker,2,2025-05-27 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503464,SKU101,Wireless Optical Mouse,1,2025-11-14 09:00:00,14.99,,France,Missing CustomerID
+503397,SKU108,Ergonomic Wrist Rest,2,2025-06-27 09:00:00,12.5,,Spain,Missing CustomerID
+503448,SKU106,27-Inch Monitor Arm,2,2025-01-11 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503256,SKU104,Laptop Cooling Stand,2,2025-12-27 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503345,SKU103,USB-C Multiport Hub,1,2025-03-13 09:00:00,28.0,,Germany,Missing CustomerID
+503451,SKU104,Laptop Cooling Stand,1,2025-07-12 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503394,SKU104,Laptop Cooling Stand,1,2025-01-12 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503409,SKU103,USB-C Multiport Hub,1,2025-09-07 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503388,SKU105,Noise Cancelling Earbuds,2,2025-11-17 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503257,SKU112,Bluetooth Travel Speaker,2,2025-02-02 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503386,SKU101,Wireless Optical Mouse,2,2025-05-10 09:00:00,14.99,,India,Missing CustomerID
+503499,SKU101,Wireless Optical Mouse,3,2025-01-20 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503353,SKU111,Braided USB-C Cable 2m,1,2025-03-28 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503302,SKU106,27-Inch Monitor Arm,1,2025-02-20 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503424,SKU106,27-Inch Monitor Arm,1,2025-12-17 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503497,SKU104,Laptop Cooling Stand,2,2025-06-04 09:00:00,24.75,,France,Missing CustomerID
+503474,SKU110,Desk LED Light Bar,2,2025-02-18 09:00:00,31.0,,United Kingdom,Missing CustomerID
+503350,SKU112,Bluetooth Travel Speaker,2,2025-05-25 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503406,SKU108,Ergonomic Wrist Rest,1,2025-12-02 09:00:00,12.5,,Germany,Missing CustomerID
+503382,SKU103,USB-C Multiport Hub,3,2025-09-07 09:00:00,28.0,,Germany,Missing CustomerID
+503465,SKU111,Braided USB-C Cable 2m,1,2025-10-28 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503476,SKU112,Bluetooth Travel Speaker,2,2025-11-27 09:00:00,48.0,,Germany,Missing CustomerID
+503352,SKU110,Desk LED Light Bar,2,2025-02-21 09:00:00,31.0,,United Kingdom,Missing CustomerID
+503307,SKU101,Wireless Optical Mouse,1,2025-07-12 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503326,SKU102,Mechanical Keyboard RGB,1,2025-06-10 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503273,SKU104,Laptop Cooling Stand,1,2025-01-19 09:00:00,24.75,,Germany,Missing CustomerID
+503396,SKU102,Mechanical Keyboard RGB,3,2025-03-02 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503286,SKU104,Laptop Cooling Stand,1,2025-06-09 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503384,SKU103,USB-C Multiport Hub,2,2025-01-04 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503428,SKU105,Noise Cancelling Earbuds,2,2025-12-04 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503329,SKU103,USB-C Multiport Hub,2,2025-06-08 09:00:00,28.0,,Germany,Missing CustomerID
+503381,SKU105,Noise Cancelling Earbuds,2,2025-09-10 09:00:00,42.0,,Germany,Missing CustomerID
+503419,SKU106,27-Inch Monitor Arm,1,2025-11-13 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503316,SKU111,Braided USB-C Cable 2m,2,2025-04-10 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503365,SKU106,27-Inch Monitor Arm,3,2025-03-10 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503338,SKU109,Portable SSD 500GB,1,2025-12-07 09:00:00,72.0,,France,Missing CustomerID
+503290,SKU103,USB-C Multiport Hub,3,2025-08-06 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503295,SKU103,USB-C Multiport Hub,2,2025-10-17 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503299,SKU105,Noise Cancelling Earbuds,1,2025-02-03 09:00:00,42.0,,France,Missing CustomerID
+503287,SKU112,Bluetooth Travel Speaker,2,2025-03-21 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503420,SKU109,Portable SSD 500GB,1,2025-01-27 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503375,SKU105,Noise Cancelling Earbuds,1,2025-03-12 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503442,SKU107,HD Webcam 1080p,2,2025-08-02 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503354,SKU105,Noise Cancelling Earbuds,3,2025-01-22 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503401,SKU106,27-Inch Monitor Arm,2,2025-04-21 09:00:00,65.0,,Netherlands,Missing CustomerID
+503435,SKU106,27-Inch Monitor Arm,2,2025-06-15 09:00:00,65.0,,France,Missing CustomerID
+503408,SKU101,Wireless Optical Mouse,1,2025-09-10 09:00:00,14.99,,France,Missing CustomerID
+503473,SKU101,Wireless Optical Mouse,1,2025-02-16 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503351,SKU109,Portable SSD 500GB,3,2025-04-08 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503357,SKU111,Braided USB-C Cable 2m,3,2025-08-05 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503261,SKU102,Mechanical Keyboard RGB,1,2025-11-28 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503266,SKU106,27-Inch Monitor Arm,3,2025-12-14 09:00:00,65.0,,Spain,Missing CustomerID
+503485,SKU101,Wireless Optical Mouse,1,2025-07-26 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503293,SKU110,Desk LED Light Bar,1,2025-08-02 09:00:00,31.0,,Germany,Missing CustomerID
+503347,SKU105,Noise Cancelling Earbuds,3,2025-09-12 09:00:00,42.0,,Germany,Missing CustomerID
+503427,SKU105,Noise Cancelling Earbuds,1,2025-10-25 09:00:00,42.0,,Germany,Missing CustomerID
+503389,SKU106,27-Inch Monitor Arm,3,2025-10-19 09:00:00,65.0,,Netherlands,Missing CustomerID
+503466,SKU110,Desk LED Light Bar,3,2025-12-21 09:00:00,31.0,,United Kingdom,Missing CustomerID
+503403,SKU101,Wireless Optical Mouse,1,2025-09-22 09:00:00,14.99,,India,Missing CustomerID
+503400,SKU112,Bluetooth Travel Speaker,1,2025-05-29 09:00:00,48.0,,Netherlands,Missing CustomerID
+503494,SKU110,Desk LED Light Bar,2,2025-09-28 09:00:00,31.0,,United Kingdom,Missing CustomerID
+503359,SKU112,Bluetooth Travel Speaker,1,2025-04-24 09:00:00,48.0,,India,Missing CustomerID
+503348,SKU112,Bluetooth Travel Speaker,2,2025-03-21 09:00:00,48.0,,Germany,Missing CustomerID
+503484,SKU105,Noise Cancelling Earbuds,3,2025-05-07 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503456,SKU109,Portable SSD 500GB,1,2025-07-21 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503278,SKU105,Noise Cancelling Earbuds,2,2025-02-18 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503481,SKU108,Ergonomic Wrist Rest,3,2025-07-19 09:00:00,12.5,,France,Missing CustomerID
+503423,SKU112,Bluetooth Travel Speaker,3,2025-10-03 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503294,SKU107,HD Webcam 1080p,3,2025-11-22 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503279,SKU109,Portable SSD 500GB,2,2025-05-16 09:00:00,72.0,,France,Missing CustomerID
+503413,SKU109,Portable SSD 500GB,1,2025-08-17 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503376,SKU111,Braided USB-C Cable 2m,3,2025-10-16 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503285,SKU110,Desk LED Light Bar,1,2025-12-28 09:00:00,31.0,,Netherlands,Missing CustomerID
+503304,SKU106,27-Inch Monitor Arm,3,2025-03-20 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503437,SKU109,Portable SSD 500GB,2,2025-03-04 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503458,SKU112,Bluetooth Travel Speaker,2,2025-06-14 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503325,SKU107,HD Webcam 1080p,2,2025-01-20 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503495,SKU106,27-Inch Monitor Arm,1,2025-12-12 09:00:00,65.0,,Netherlands,Missing CustomerID
+503319,SKU101,Wireless Optical Mouse,1,2025-01-16 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503487,SKU103,USB-C Multiport Hub,3,2025-04-18 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503315,SKU105,Noise Cancelling Earbuds,1,2025-06-02 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503320,SKU104,Laptop Cooling Stand,3,2025-06-13 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503335,SKU109,Portable SSD 500GB,2,2025-03-03 09:00:00,72.0,,Germany,Missing CustomerID
+503407,SKU106,27-Inch Monitor Arm,3,2025-12-18 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503360,SKU108,Ergonomic Wrist Rest,2,2025-05-05 09:00:00,12.5,,India,Missing CustomerID
+503489,SKU108,Ergonomic Wrist Rest,2,2025-09-15 09:00:00,12.5,,France,Missing CustomerID
+503498,SKU107,HD Webcam 1080p,2,2025-09-26 09:00:00,36.25,,France,Missing CustomerID
+503446,SKU108,Ergonomic Wrist Rest,2,2025-05-22 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503272,SKU108,Ergonomic Wrist Rest,3,2025-06-04 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503507,SKU107,HD Webcam 1080p,2,2025-09-09 09:00:00,36.25,,France,Missing CustomerID
+503436,SKU112,Bluetooth Travel Speaker,1,2025-07-21 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503488,SKU112,Bluetooth Travel Speaker,3,2025-10-13 09:00:00,48.0,,India,Missing CustomerID
+503470,SKU107,HD Webcam 1080p,2,2025-03-11 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503254,SKU104,Laptop Cooling Stand,1,2025-10-16 09:00:00,24.75,,India,Missing CustomerID
+503444,SKU105,Noise Cancelling Earbuds,3,2025-02-25 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503264,SKU104,Laptop Cooling Stand,3,2025-02-03 09:00:00,24.75,,Germany,Missing CustomerID
+503459,SKU105,Noise Cancelling Earbuds,2,2025-12-17 09:00:00,42.0,,Germany,Missing CustomerID
+503310,SKU101,Wireless Optical Mouse,1,2025-05-14 09:00:00,14.99,,France,Missing CustomerID
+503289,SKU104,Laptop Cooling Stand,1,2025-02-25 09:00:00,24.75,,Netherlands,Missing CustomerID
+503367,SKU101,Wireless Optical Mouse,3,2025-11-26 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503395,SKU111,Braided USB-C Cable 2m,1,2025-01-05 09:00:00,9.99,,Germany,Missing CustomerID
+503467,SKU108,Ergonomic Wrist Rest,1,2025-11-04 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503275,SKU109,Portable SSD 500GB,2,2025-04-16 09:00:00,72.0,,France,Missing CustomerID
+503270,SKU108,Ergonomic Wrist Rest,1,2025-03-24 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503492,SKU109,Portable SSD 500GB,3,2025-08-22 09:00:00,72.0,,India,Missing CustomerID
+503506,SKU107,HD Webcam 1080p,3,2025-04-30 09:00:00,36.25,,France,Missing CustomerID
+503504,SKU110,Desk LED Light Bar,3,2025-01-22 09:00:00,31.0,,United Kingdom,Missing CustomerID
+503324,SKU109,Portable SSD 500GB,1,2025-04-15 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503425,SKU111,Braided USB-C Cable 2m,3,2025-09-23 09:00:00,9.99,,Germany,Missing CustomerID
+503358,SKU112,Bluetooth Travel Speaker,3,2025-01-17 09:00:00,48.0,,France,Missing CustomerID
+503398,SKU108,Ergonomic Wrist Rest,2,2025-10-04 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503288,SKU101,Wireless Optical Mouse,3,2025-06-15 09:00:00,14.99,,Germany,Missing CustomerID
+503308,SKU111,Braided USB-C Cable 2m,3,2025-11-27 09:00:00,9.99,,France,Missing CustomerID
+503372,SKU112,Bluetooth Travel Speaker,1,2025-05-18 09:00:00,48.0,,Spain,Missing CustomerID
+503317,SKU101,Wireless Optical Mouse,3,2025-04-01 09:00:00,14.99,,Netherlands,Missing CustomerID
+503438,SKU111,Braided USB-C Cable 2m,2,2025-07-01 09:00:00,9.99,,Spain,Missing CustomerID
+503263,SKU103,USB-C Multiport Hub,1,2025-10-25 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503417,SKU103,USB-C Multiport Hub,3,2025-09-03 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503300,SKU109,Portable SSD 500GB,2,2025-03-19 09:00:00,72.0,,Netherlands,Missing CustomerID
+503339,SKU110,Desk LED Light Bar,2,2025-11-03 09:00:00,31.0,,Germany,Missing CustomerID
+503414,SKU103,USB-C Multiport Hub,3,2025-04-14 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503321,SKU106,27-Inch Monitor Arm,2,2025-01-14 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503268,SKU102,Mechanical Keyboard RGB,3,2025-01-21 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503327,SKU105,Noise Cancelling Earbuds,3,2025-04-24 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503469,SKU102,Mechanical Keyboard RGB,2,2025-06-17 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503255,SKU107,HD Webcam 1080p,3,2025-08-23 09:00:00,36.25,,France,Missing CustomerID
+503364,SKU106,27-Inch Monitor Arm,1,2025-04-15 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503431,SKU101,Wireless Optical Mouse,1,2025-07-29 09:00:00,14.99,,India,Missing CustomerID
+503291,SKU102,Mechanical Keyboard RGB,2,2025-10-09 09:00:00,54.5,,France,Missing CustomerID
+503383,SKU110,Desk LED Light Bar,3,2025-04-13 09:00:00,31.0,,Germany,Missing CustomerID
+503332,SKU101,Wireless Optical Mouse,1,2025-05-21 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503480,SKU106,27-Inch Monitor Arm,1,2025-04-27 09:00:00,65.0,,Spain,Missing CustomerID
+503462,SKU104,Laptop Cooling Stand,1,2025-06-03 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503328,SKU102,Mechanical Keyboard RGB,3,2025-11-29 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503441,SKU111,Braided USB-C Cable 2m,1,2025-11-28 09:00:00,9.99,,Germany,Missing CustomerID
+503421,SKU112,Bluetooth Travel Speaker,1,2025-05-08 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503390,SKU103,USB-C Multiport Hub,2,2025-12-21 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503269,SKU109,Portable SSD 500GB,1,2025-12-20 09:00:00,72.0,,Netherlands,Missing CustomerID
+503318,SKU101,Wireless Optical Mouse,2,2025-04-22 09:00:00,14.99,,France,Missing CustomerID
+503475,SKU104,Laptop Cooling Stand,1,2025-04-07 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503274,SKU105,Noise Cancelling Earbuds,1,2025-05-18 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503410,SKU104,Laptop Cooling Stand,2,2025-06-29 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503402,SKU111,Braided USB-C Cable 2m,2,2025-09-04 09:00:00,9.99,,India,Missing CustomerID
+503434,SKU112,Bluetooth Travel Speaker,2,2025-05-08 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503277,SKU108,Ergonomic Wrist Rest,1,2025-05-31 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503439,SKU111,Braided USB-C Cable 2m,3,2025-02-27 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503461,SKU103,USB-C Multiport Hub,2,2025-02-21 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503503,SKU107,HD Webcam 1080p,3,2025-03-21 09:00:00,36.25,,Germany,Missing CustomerID
+503482,SKU108,Ergonomic Wrist Rest,1,2025-11-04 09:00:00,12.5,,Germany,Missing CustomerID
+503282,SKU101,Wireless Optical Mouse,1,2025-11-06 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503415,SKU103,USB-C Multiport Hub,2,2025-03-07 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503429,SKU102,Mechanical Keyboard RGB,3,2025-10-02 09:00:00,54.5,,France,Missing CustomerID
+503457,SKU102,Mechanical Keyboard RGB,1,2025-01-27 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503468,SKU110,Desk LED Light Bar,2,2025-06-23 09:00:00,31.0,,United Kingdom,Missing CustomerID
+503443,SKU111,Braided USB-C Cable 2m,3,2025-07-08 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503511,SKU101,Wireless Optical Mouse,1,2025-05-13 09:00:00,14.99,,Germany,Missing CustomerID
+503392,SKU108,Ergonomic Wrist Rest,1,2025-04-17 09:00:00,12.5,,Spain,Missing CustomerID
+503377,SKU103,USB-C Multiport Hub,2,2025-08-12 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503297,SKU108,Ergonomic Wrist Rest,3,2025-07-08 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503501,SKU111,Braided USB-C Cable 2m,1,2025-11-01 09:00:00,9.99,,Germany,Missing CustomerID
+503305,SKU101,Wireless Optical Mouse,3,2025-06-09 09:00:00,14.99,,India,Missing CustomerID
+503500,SKU110,Desk LED Light Bar,2,2025-12-14 09:00:00,31.0,,United Kingdom,Missing CustomerID
+503346,SKU101,Wireless Optical Mouse,1,2025-07-12 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503337,SKU107,HD Webcam 1080p,3,2025-03-07 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503340,SKU110,Desk LED Light Bar,2,2025-12-03 09:00:00,31.0,,France,Missing CustomerID
+503378,SKU111,Braided USB-C Cable 2m,3,2025-06-05 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503478,SKU102,Mechanical Keyboard RGB,2,2025-06-03 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503387,SKU104,Laptop Cooling Stand,1,2025-04-30 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503374,SKU111,Braided USB-C Cable 2m,3,2025-09-08 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503366,SKU103,USB-C Multiport Hub,1,2025-12-06 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503370,SKU104,Laptop Cooling Stand,1,2025-06-26 09:00:00,24.75,,Germany,Missing CustomerID
+503508,SKU104,Laptop Cooling Stand,2,2025-11-17 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503334,SKU112,Bluetooth Travel Speaker,3,2025-06-24 09:00:00,48.0,,France,Missing CustomerID
+503260,SKU112,Bluetooth Travel Speaker,3,2025-06-14 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503493,SKU102,Mechanical Keyboard RGB,1,2025-07-17 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503380,SKU112,Bluetooth Travel Speaker,3,2025-05-01 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503411,SKU109,Portable SSD 500GB,2,2025-06-07 09:00:00,72.0,,France,Missing CustomerID
+503281,SKU109,Portable SSD 500GB,3,2025-12-11 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503491,SKU104,Laptop Cooling Stand,1,2025-11-16 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503341,SKU108,Ergonomic Wrist Rest,1,2025-04-12 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503355,SKU109,Portable SSD 500GB,2,2025-04-27 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503333,SKU101,Wireless Optical Mouse,3,2025-12-09 09:00:00,14.99,,India,Missing CustomerID
+503322,SKU105,Noise Cancelling Earbuds,1,2025-12-10 09:00:00,42.0,,France,Missing CustomerID
+503477,SKU108,Ergonomic Wrist Rest,3,2025-06-29 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503309,SKU111,Braided USB-C Cable 2m,2,2025-02-15 09:00:00,9.99,,France,Missing CustomerID
+503292,SKU108,Ergonomic Wrist Rest,3,2025-08-11 09:00:00,12.5,,Netherlands,Missing CustomerID
+503312,SKU109,Portable SSD 500GB,3,2025-08-15 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503368,SKU103,USB-C Multiport Hub,3,2025-06-11 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503510,SKU101,Wireless Optical Mouse,2,2025-01-11 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503422,SKU102,Mechanical Keyboard RGB,2,2025-09-17 09:00:00,54.5,,Germany,Missing CustomerID
+503271,SKU103,USB-C Multiport Hub,3,2025-12-02 09:00:00,28.0,,Netherlands,Missing CustomerID
+503450,SKU104,Laptop Cooling Stand,2,2025-08-02 09:00:00,24.75,,India,Missing CustomerID
+503496,SKU106,27-Inch Monitor Arm,3,2025-12-19 09:00:00,65.0,,Germany,Missing CustomerID
+503296,SKU101,Wireless Optical Mouse,1,2025-06-05 09:00:00,14.99,,France,Missing CustomerID
+503479,SKU112,Bluetooth Travel Speaker,1,2025-04-03 09:00:00,48.0,,France,Missing CustomerID
+503298,SKU102,Mechanical Keyboard RGB,1,2025-01-31 09:00:00,54.5,,Germany,Missing CustomerID
+503301,SKU111,Braided USB-C Cable 2m,1,2025-04-03 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503426,SKU108,Ergonomic Wrist Rest,2,2025-04-27 09:00:00,12.5,,Germany,Missing CustomerID
+503405,SKU109,Portable SSD 500GB,2,2025-02-20 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503349,SKU102,Mechanical Keyboard RGB,1,2025-04-20 09:00:00,54.5,,Netherlands,Missing CustomerID
+503512,SKU105,Noise Cancelling Earbuds,3,2025-03-01 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503453,SKU101,Wireless Optical Mouse,1,2025-09-14 09:00:00,14.99,,Germany,Missing CustomerID
+503430,SKU102,Mechanical Keyboard RGB,1,2025-04-15 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503460,SKU107,HD Webcam 1080p,2,2025-07-22 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503314,SKU103,USB-C Multiport Hub,3,2025-03-27 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503344,SKU109,Portable SSD 500GB,3,2025-06-25 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503259,SKU106,27-Inch Monitor Arm,1,2025-08-05 09:00:00,65.0,,India,Missing CustomerID
+503447,SKU110,Desk LED Light Bar,3,2025-12-01 09:00:00,31.0,,United Kingdom,Missing CustomerID
+503258,SKU107,HD Webcam 1080p,3,2025-02-10 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503449,SKU104,Laptop Cooling Stand,2,2025-04-28 09:00:00,24.75,,India,Missing CustomerID
+503399,SKU107,HD Webcam 1080p,2,2025-04-22 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503404,SKU109,Portable SSD 500GB,3,2025-03-17 09:00:00,72.0,,Germany,Missing CustomerID
+503471,SKU102,Mechanical Keyboard RGB,3,2025-09-28 09:00:00,54.5,,Germany,Missing CustomerID
+503336,SKU106,27-Inch Monitor Arm,2,2025-05-02 09:00:00,65.0,,United Kingdom,Missing CustomerID
+503369,SKU112,Bluetooth Travel Speaker,3,2025-06-22 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503356,SKU108,Ergonomic Wrist Rest,1,2025-08-17 09:00:00,12.5,,France,Missing CustomerID
+503283,SKU102,Mechanical Keyboard RGB,1,2025-11-03 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503363,SKU104,Laptop Cooling Stand,2,2025-11-13 09:00:00,24.75,,India,Missing CustomerID
+503323,SKU106,27-Inch Monitor Arm,1,2025-09-01 09:00:00,65.0,,India,Missing CustomerID
+503362,SKU102,Mechanical Keyboard RGB,2,2025-07-09 09:00:00,54.5,,United Kingdom,Missing CustomerID
+503342,SKU103,USB-C Multiport Hub,1,2025-11-12 09:00:00,28.0,,Germany,Missing CustomerID
+503303,SKU109,Portable SSD 500GB,2,2025-03-25 09:00:00,72.0,,India,Missing CustomerID
+503393,SKU111,Braided USB-C Cable 2m,1,2025-01-07 09:00:00,9.99,,Germany,Missing CustomerID
+503373,SKU109,Portable SSD 500GB,2,2025-10-31 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503452,SKU103,USB-C Multiport Hub,2,2025-02-21 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503490,SKU111,Braided USB-C Cable 2m,2,2025-11-19 09:00:00,9.99,,India,Missing CustomerID
+503483,SKU103,USB-C Multiport Hub,2,2025-08-25 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503267,SKU104,Laptop Cooling Stand,3,2025-11-27 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503486,SKU108,Ergonomic Wrist Rest,3,2025-10-30 09:00:00,12.5,,Netherlands,Missing CustomerID
+503361,SKU112,Bluetooth Travel Speaker,2,2025-10-18 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503385,SKU102,Mechanical Keyboard RGB,3,2025-07-08 09:00:00,54.5,,Germany,Missing CustomerID
+503472,SKU111,Braided USB-C Cable 2m,2,2025-03-23 09:00:00,9.99,,France,Missing CustomerID
+503331,SKU105,Noise Cancelling Earbuds,1,2025-05-01 09:00:00,42.0,,Spain,Missing CustomerID
+503433,SKU104,Laptop Cooling Stand,2,2025-06-30 09:00:00,24.75,,United Kingdom,Missing CustomerID
+503265,SKU112,Bluetooth Travel Speaker,3,2025-09-17 09:00:00,48.0,,Germany,Missing CustomerID
+503276,SKU105,Noise Cancelling Earbuds,1,2025-05-10 09:00:00,42.0,,United Kingdom,Missing CustomerID
+503505,SKU103,USB-C Multiport Hub,2,2025-10-20 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503502,SKU111,Braided USB-C Cable 2m,3,2025-07-25 09:00:00,9.99,,United Kingdom,Missing CustomerID
+503262,SKU112,Bluetooth Travel Speaker,3,2025-11-10 09:00:00,48.0,,United Kingdom,Missing CustomerID
+503513,SKU109,Portable SSD 500GB,3,2025-04-30 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503418,SKU103,USB-C Multiport Hub,2,2025-07-15 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503284,SKU111,Braided USB-C Cable 2m,3,2025-05-04 09:00:00,9.99,,Germany,Missing CustomerID
+503306,SKU101,Wireless Optical Mouse,2,2025-07-07 09:00:00,14.99,,United Kingdom,Missing CustomerID
+503280,SKU101,Wireless Optical Mouse,1,2025-03-22 09:00:00,14.99,,Germany,Missing CustomerID
+503440,SKU108,Ergonomic Wrist Rest,3,2025-05-10 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503371,SKU103,USB-C Multiport Hub,3,2025-03-17 09:00:00,28.0,,United Kingdom,Missing CustomerID
+503343,SKU107,HD Webcam 1080p,2,2025-07-01 09:00:00,36.25,,United Kingdom,Missing CustomerID
+503412,SKU107,HD Webcam 1080p,3,2025-04-21 09:00:00,36.25,,Germany,Missing CustomerID
+503379,SKU109,Portable SSD 500GB,2,2025-09-20 09:00:00,72.0,,United Kingdom,Missing CustomerID
+503455,SKU101,Wireless Optical Mouse,1,2025-05-13 09:00:00,14.99,,France,Missing CustomerID
+503330,SKU108,Ergonomic Wrist Rest,3,2025-05-28 09:00:00,12.5,,United Kingdom,Missing CustomerID
+503463,SKU109,Portable SSD 500GB,2,2025-11-01 09:00:00,72.0,,France,Missing CustomerID
+503526,SKU103,USB-C Multiport Hub,1,2025-07-12 09:00:00,28.0,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503542,SKU109,Portable SSD 500GB,1,2025-08-11 09:00:00,72.0,-999,United Kingdom,Malformed or non-positive CustomerID
+503555,SKU103,USB-C Multiport Hub,1,2025-07-23 09:00:00,28.0,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503549,SKU104,Laptop Cooling Stand,1,2025-10-21 09:00:00,24.75,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503517,SKU111,Braided USB-C Cable 2m,1,2025-03-10 09:00:00,9.99,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503551,SKU111,Braided USB-C Cable 2m,1,2025-09-26 09:00:00,9.99,-999,United Kingdom,Malformed or non-positive CustomerID
+503534,SKU103,USB-C Multiport Hub,1,2025-03-30 09:00:00,28.0,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503535,SKU103,USB-C Multiport Hub,1,2025-12-15 09:00:00,28.0,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503550,SKU103,USB-C Multiport Hub,1,2025-04-13 09:00:00,28.0,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503523,SKU109,Portable SSD 500GB,1,2025-10-03 09:00:00,72.0,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503545,SKU106,27-Inch Monitor Arm,1,2025-09-13 09:00:00,65.0,-999,United Kingdom,Malformed or non-positive CustomerID
+503536,SKU105,Noise Cancelling Earbuds,1,2025-06-01 09:00:00,42.0,-999,United Kingdom,Malformed or non-positive CustomerID
+503541,SKU112,Bluetooth Travel Speaker,1,2025-07-05 09:00:00,48.0,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503537,SKU107,HD Webcam 1080p,1,2025-08-11 09:00:00,36.25,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503557,SKU108,Ergonomic Wrist Rest,1,2025-07-28 09:00:00,12.5,-999,United Kingdom,Malformed or non-positive CustomerID
+503530,SKU101,Wireless Optical Mouse,1,2025-03-30 09:00:00,14.99,-999,United Kingdom,Malformed or non-positive CustomerID
+503528,SKU102,Mechanical Keyboard RGB,1,2025-08-02 09:00:00,54.5,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503524,SKU111,Braided USB-C Cable 2m,1,2025-07-26 09:00:00,9.99,-999,United Kingdom,Malformed or non-positive CustomerID
+503544,SKU103,USB-C Multiport Hub,1,2025-07-27 09:00:00,28.0,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503519,SKU108,Ergonomic Wrist Rest,1,2025-11-03 09:00:00,12.5,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503546,SKU101,Wireless Optical Mouse,1,2025-06-03 09:00:00,14.99,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503516,SKU103,USB-C Multiport Hub,1,2025-10-07 09:00:00,28.0,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503533,SKU109,Portable SSD 500GB,1,2025-01-15 09:00:00,72.0,-999,United Kingdom,Malformed or non-positive CustomerID
+503518,SKU101,Wireless Optical Mouse,1,2025-11-26 09:00:00,14.99,-999,United Kingdom,Malformed or non-positive CustomerID
+503515,SKU108,Ergonomic Wrist Rest,1,2025-06-13 09:00:00,12.5,-999,United Kingdom,Malformed or non-positive CustomerID
+503531,SKU109,Portable SSD 500GB,1,2025-11-26 09:00:00,72.0,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503529,SKU107,HD Webcam 1080p,1,2025-05-15 09:00:00,36.25,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503532,SKU101,Wireless Optical Mouse,1,2025-03-10 09:00:00,14.99,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503556,SKU110,Desk LED Light Bar,1,2025-02-10 09:00:00,31.0,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503558,SKU105,Noise Cancelling Earbuds,1,2025-10-23 09:00:00,42.0,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503538,SKU102,Mechanical Keyboard RGB,1,2025-12-24 09:00:00,54.5,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503520,SKU101,Wireless Optical Mouse,1,2025-09-13 09:00:00,14.99,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503552,SKU105,Noise Cancelling Earbuds,1,2025-01-14 09:00:00,42.0,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503540,SKU102,Mechanical Keyboard RGB,1,2025-09-01 09:00:00,54.5,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503553,SKU110,Desk LED Light Bar,1,2025-10-24 09:00:00,31.0,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503548,SKU109,Portable SSD 500GB,1,2025-04-14 09:00:00,72.0,-999,United Kingdom,Malformed or non-positive CustomerID
+503547,SKU104,Laptop Cooling Stand,1,2025-10-07 09:00:00,24.75,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503554,SKU112,Bluetooth Travel Speaker,1,2025-03-03 09:00:00,48.0,-999,United Kingdom,Malformed or non-positive CustomerID
+503527,SKU107,HD Webcam 1080p,1,2025-12-29 09:00:00,36.25,-999,United Kingdom,Malformed or non-positive CustomerID
+503514,SKU102,Mechanical Keyboard RGB,1,2025-02-04 09:00:00,54.5,INVALID_ID,United Kingdom,Malformed or non-positive CustomerID
+503539,SKU107,HD Webcam 1080p,1,2025-06-17 09:00:00,36.25,-999,United Kingdom,Malformed or non-positive CustomerID
+503522,SKU110,Desk LED Light Bar,1,2025-12-04 09:00:00,31.0,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503521,SKU108,Ergonomic Wrist Rest,1,2025-11-26 09:00:00,12.5,-999,United Kingdom,Malformed or non-positive CustomerID
+503525,SKU102,Mechanical Keyboard RGB,1,2025-09-23 09:00:00,54.5,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503543,SKU107,HD Webcam 1080p,1,2025-07-30 09:00:00,36.25,CUST_NA,United Kingdom,Malformed or non-positive CustomerID
+503568,SKU112,Bluetooth Travel Speaker,2,31-02-2025,48.0,10833,Germany,Invalid InvoiceDate
+503564,SKU109,Portable SSD 500GB,2,2025-13-45 10:00:00,72.0,10269,Germany,Invalid InvoiceDate
+503576,SKU103,USB-C Multiport Hub,2,2025/99/01,28.0,10602,Germany,Invalid InvoiceDate
+503590,SKU108,Ergonomic Wrist Rest,2,INVALID_DATE,12.5,10412,Germany,Invalid InvoiceDate
+503574,SKU107,HD Webcam 1080p,2,2025-13-45 10:00:00,36.25,10705,Germany,Invalid InvoiceDate
+503586,SKU102,Mechanical Keyboard RGB,2,2025/99/01,54.5,10744,Germany,Invalid InvoiceDate
+503571,SKU101,Wireless Optical Mouse,2,2025/99/01,14.99,10771,Germany,Invalid InvoiceDate
+503559,SKU109,Portable SSD 500GB,2,2025-13-45 10:00:00,72.0,10375,Germany,Invalid InvoiceDate
+503569,SKU106,27-Inch Monitor Arm,2,2025-13-45 10:00:00,65.0,10308,Germany,Invalid InvoiceDate
+503560,SKU108,Ergonomic Wrist Rest,2,INVALID_DATE,12.5,10456,Germany,Invalid InvoiceDate
+503584,SKU101,Wireless Optical Mouse,2,2025-13-45 10:00:00,14.99,10502,Germany,Invalid InvoiceDate
+503593,SKU103,USB-C Multiport Hub,2,31-02-2025,28.0,10164,Germany,Invalid InvoiceDate
+503580,SKU102,Mechanical Keyboard RGB,2,INVALID_DATE,54.5,10514,Germany,Invalid InvoiceDate
+503567,SKU108,Ergonomic Wrist Rest,2,,12.5,10027,Germany,Invalid InvoiceDate
+503563,SKU106,27-Inch Monitor Arm,2,31-02-2025,65.0,10582,Germany,Invalid InvoiceDate
+503582,SKU112,Bluetooth Travel Speaker,2,,48.0,10440,Germany,Invalid InvoiceDate
+503588,SKU102,Mechanical Keyboard RGB,2,31-02-2025,54.5,10459,Germany,Invalid InvoiceDate
+503581,SKU110,Desk LED Light Bar,2,2025/99/01,31.0,10080,Germany,Invalid InvoiceDate
+503592,SKU101,Wireless Optical Mouse,2,,14.99,10054,Germany,Invalid InvoiceDate
+503566,SKU111,Braided USB-C Cable 2m,2,2025/99/01,9.99,10697,Germany,Invalid InvoiceDate
+503589,SKU110,Desk LED Light Bar,2,2025-13-45 10:00:00,31.0,10483,Germany,Invalid InvoiceDate
+503575,SKU106,27-Inch Monitor Arm,2,INVALID_DATE,65.0,10826,Germany,Invalid InvoiceDate
+503577,SKU107,HD Webcam 1080p,2,,36.25,10471,Germany,Invalid InvoiceDate
+503583,SKU107,HD Webcam 1080p,2,31-02-2025,36.25,10554,Germany,Invalid InvoiceDate
+503585,SKU104,Laptop Cooling Stand,2,INVALID_DATE,24.75,10732,Germany,Invalid InvoiceDate
+503565,SKU101,Wireless Optical Mouse,2,INVALID_DATE,14.99,10696,Germany,Invalid InvoiceDate
+503591,SKU107,HD Webcam 1080p,2,2025/99/01,36.25,10685,Germany,Invalid InvoiceDate
+503573,SKU107,HD Webcam 1080p,2,31-02-2025,36.25,10275,Germany,Invalid InvoiceDate
+503572,SKU110,Desk LED Light Bar,2,,31.0,10137,Germany,Invalid InvoiceDate
+503579,SKU105,Noise Cancelling Earbuds,2,2025-13-45 10:00:00,42.0,10483,Germany,Invalid InvoiceDate
+503570,SKU108,Ergonomic Wrist Rest,2,INVALID_DATE,12.5,10159,Germany,Invalid InvoiceDate
+503561,SKU105,Noise Cancelling Earbuds,2,2025/99/01,42.0,10172,Germany,Invalid InvoiceDate
+503587,SKU101,Wireless Optical Mouse,2,,14.99,10030,Germany,Invalid InvoiceDate
+503562,SKU108,Ergonomic Wrist Rest,2,,12.5,10215,Germany,Invalid InvoiceDate
+503578,SKU112,Bluetooth Travel Speaker,2,31-02-2025,48.0,10609,Germany,Invalid InvoiceDate
+503597,SKU103,USB-C Multiport Hub,2,2025-03-12 09:00:00,-9.96,10328,France,Invalid or non-positive UnitPrice
+503618,SKU107,HD Webcam 1080p,2,2025-02-22 09:00:00,0.0,10307,France,Invalid or non-positive UnitPrice
+503619,SKU104,Laptop Cooling Stand,2,2025-04-02 09:00:00,-15.2,10375,France,Invalid or non-positive UnitPrice
+503600,SKU106,27-Inch Monitor Arm,2,2025-12-03 09:00:00,0.0,10721,France,Invalid or non-positive UnitPrice
+503615,SKU108,Ergonomic Wrist Rest,2,2025-03-21 09:00:00,-6.19,10747,France,Invalid or non-positive UnitPrice
+503631,SKU112,Bluetooth Travel Speaker,2,2025-10-01 09:00:00,-22.99,10479,France,Invalid or non-positive UnitPrice
+503601,SKU107,HD Webcam 1080p,2,2025-04-07 09:00:00,-17.67,10112,France,Invalid or non-positive UnitPrice
+503633,SKU101,Wireless Optical Mouse,2,2025-04-08 09:00:00,-16.98,10146,France,Invalid or non-positive UnitPrice
+503636,SKU104,Laptop Cooling Stand,2,2025-12-11 09:00:00,0.0,10555,France,Invalid or non-positive UnitPrice
+503614,SKU108,Ergonomic Wrist Rest,2,2025-07-10 09:00:00,0.0,10693,France,Invalid or non-positive UnitPrice
+503628,SKU111,Braided USB-C Cable 2m,2,2025-02-24 09:00:00,0.0,10229,France,Invalid or non-positive UnitPrice
+503616,SKU111,Braided USB-C Cable 2m,2,2025-04-10 09:00:00,0.0,10729,France,Invalid or non-positive UnitPrice
+503641,SKU108,Ergonomic Wrist Rest,2,2025-11-26 09:00:00,-24.04,10236,France,Invalid or non-positive UnitPrice
+503630,SKU110,Desk LED Light Bar,2,2025-01-29 09:00:00,0.0,10395,France,Invalid or non-positive UnitPrice
+503609,SKU107,HD Webcam 1080p,2,2025-06-14 09:00:00,-13.31,10629,France,Invalid or non-positive UnitPrice
+503627,SKU105,Noise Cancelling Earbuds,2,2025-10-25 09:00:00,-6.18,10099,France,Invalid or non-positive UnitPrice
+503596,SKU103,USB-C Multiport Hub,2,2025-04-23 09:00:00,0.0,10524,France,Invalid or non-positive UnitPrice
+503623,SKU110,Desk LED Light Bar,2,2025-10-23 09:00:00,-19.58,10561,France,Invalid or non-positive UnitPrice
+503632,SKU109,Portable SSD 500GB,2,2025-06-11 09:00:00,0.0,10552,France,Invalid or non-positive UnitPrice
+503617,SKU102,Mechanical Keyboard RGB,2,2025-05-28 09:00:00,-18.85,10011,France,Invalid or non-positive UnitPrice
+503629,SKU111,Braided USB-C Cable 2m,2,2025-08-06 09:00:00,-10.08,10554,France,Invalid or non-positive UnitPrice
+503602,SKU103,USB-C Multiport Hub,2,2025-01-13 09:00:00,0.0,10174,France,Invalid or non-positive UnitPrice
+503604,SKU101,Wireless Optical Mouse,2,2025-10-24 09:00:00,0.0,10259,France,Invalid or non-positive UnitPrice
+503607,SKU106,27-Inch Monitor Arm,2,2025-03-24 09:00:00,-11.59,10321,France,Invalid or non-positive UnitPrice
+503635,SKU108,Ergonomic Wrist Rest,2,2025-11-14 09:00:00,-20.75,10345,France,Invalid or non-positive UnitPrice
+503613,SKU107,HD Webcam 1080p,2,2025-03-18 09:00:00,-15.22,10631,France,Invalid or non-positive UnitPrice
+503594,SKU101,Wireless Optical Mouse,2,2025-01-14 09:00:00,0.0,10664,France,Invalid or non-positive UnitPrice
+503639,SKU110,Desk LED Light Bar,2,2025-06-25 09:00:00,-9.25,10779,France,Invalid or non-positive UnitPrice
+503620,SKU109,Portable SSD 500GB,2,2025-10-24 09:00:00,0.0,10637,France,Invalid or non-positive UnitPrice
+503598,SKU103,USB-C Multiport Hub,2,2025-03-15 09:00:00,0.0,10031,France,Invalid or non-positive UnitPrice
+503603,SKU106,27-Inch Monitor Arm,2,2025-05-14 09:00:00,-25.0,10663,France,Invalid or non-positive UnitPrice
+503626,SKU102,Mechanical Keyboard RGB,2,2025-02-01 09:00:00,0.0,10265,France,Invalid or non-positive UnitPrice
+503634,SKU111,Braided USB-C Cable 2m,2,2025-08-25 09:00:00,0.0,10816,France,Invalid or non-positive UnitPrice
+503612,SKU110,Desk LED Light Bar,2,2025-12-03 09:00:00,0.0,10181,France,Invalid or non-positive UnitPrice
+503624,SKU102,Mechanical Keyboard RGB,2,2025-10-11 09:00:00,0.0,10580,France,Invalid or non-positive UnitPrice
+503610,SKU109,Portable SSD 500GB,2,2025-04-24 09:00:00,0.0,10432,France,Invalid or non-positive UnitPrice
+503642,SKU110,Desk LED Light Bar,2,2025-08-26 09:00:00,0.0,10750,France,Invalid or non-positive UnitPrice
+503621,SKU105,Noise Cancelling Earbuds,2,2025-08-21 09:00:00,-5.78,10675,France,Invalid or non-positive UnitPrice
+503622,SKU110,Desk LED Light Bar,2,2025-01-12 09:00:00,0.0,10425,France,Invalid or non-positive UnitPrice
+503605,SKU102,Mechanical Keyboard RGB,2,2025-02-11 09:00:00,-22.68,10583,France,Invalid or non-positive UnitPrice
+503599,SKU110,Desk LED Light Bar,2,2025-06-10 09:00:00,-7.03,10267,France,Invalid or non-positive UnitPrice
+503608,SKU102,Mechanical Keyboard RGB,2,2025-08-17 09:00:00,0.0,10796,France,Invalid or non-positive UnitPrice
+503643,SKU108,Ergonomic Wrist Rest,2,2025-04-15 09:00:00,-9.64,10527,France,Invalid or non-positive UnitPrice
+503637,SKU112,Bluetooth Travel Speaker,2,2025-09-14 09:00:00,-11.66,10737,France,Invalid or non-positive UnitPrice
+503595,SKU104,Laptop Cooling Stand,2,2025-12-20 09:00:00,-19.01,10316,France,Invalid or non-positive UnitPrice
+503640,SKU105,Noise Cancelling Earbuds,2,2025-04-04 09:00:00,0.0,10592,France,Invalid or non-positive UnitPrice
+503611,SKU105,Noise Cancelling Earbuds,2,2025-11-06 09:00:00,-23.8,10027,France,Invalid or non-positive UnitPrice
+503638,SKU112,Bluetooth Travel Speaker,2,2025-09-18 09:00:00,0.0,10712,France,Invalid or non-positive UnitPrice
+503606,SKU107,HD Webcam 1080p,2,2025-06-21 09:00:00,0.0,10268,France,Invalid or non-positive UnitPrice
+503625,SKU103,USB-C Multiport Hub,2,2025-04-26 09:00:00,-20.76,10484,France,Invalid or non-positive UnitPrice

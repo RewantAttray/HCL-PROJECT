@@ -1,0 +1,11 @@
+issue,rule_applied,rows_affected
+Exact duplicate rows,Kept first occurrence; quarantined exact duplicate rows to excluded_rows.csv,180
+Missing CustomerID,Quarantined transactions with blank CustomerID because RFM requires customer attribution,260
+Float-formatted CustomerID (.0 suffix),Stripped trailing .0 and converted valid numeric CustomerIDs to integer,248
+Invalid / malformed CustomerID,Quarantined non-numeric or non-positive CustomerID records to excluded_rows.csv,45
+Invalid InvoiceDate,Quarantined unparseable or blank InvoiceDate records to excluded_rows.csv,35
+Zero or negative UnitPrice,Quarantined rows with missing or non-positive UnitPrice (<= 0) to excluded_rows.csv,50
+Zero or invalid Quantity,Quarantined rows with missing or zero Quantity to excluded_rows.csv,0
+Inconsistent product Description text,Trimmed whitespace and standardized product description casing via SKU canonical map,338
+Inconsistent Country text,"Trimmed whitespace and mapped aliases (e.g., 'UK', ' united kingdom ') to canonical country names",425
+Refund / cancellation transactions,Separated InvoiceNo starting with 'C' or Quantity < 0 into refunds.csv for net spend audit,160
