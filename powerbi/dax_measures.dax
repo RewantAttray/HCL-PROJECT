@@ -1,0 +1,88 @@
+// ============================================================================
+// P12: Power BI DAX Measures — Customer Segmentation Using RFM Analysis
+// Table target: Create a dedicated `_Measures` table in Power BI Desktop
+// Repository: https://github.com/RewantAttray/HCL-PROJECT.git
+// ============================================================================
+
+// 1. Core Customer & Revenue KPIs
+Total Customers =
+COALESCE(COUNTROWS(fact_customer_rfm), 0)
+
+Total Gross Revenue =
+COALESCE(SUM(fact_customer_rfm[gross_monetary]), 0)
+
+Total Refund Amount =
+COALESCE(SUM(fact_customer_rfm[refund_amount]), 0)
+
+Total Net Revenue =
+COALESCE(SUM(fact_customer_rfm[net_monetary]), 0)
+
+Refund Rate % =
+DIVIDE([Total Refund Amount], [Total Gross Revenue], 0)
+
+// 2. RFM Averages
+Avg Recency (Days) =
+AVERAGE(fact_customer_rfm[recency_days])
+
+Avg Frequency (Orders) =
+AVERAGE(fact_customer_rfm[frequency_orders])
+
+Avg Net Monetary (£) =
+AVERAGE(fact_customer_rfm[net_monetary])
+
+// 3. Segment Size & Revenue (Empty-Segment Safe via COALESCE)
+Segment Customer Count =
+COALESCE(DISTINCTCOUNT(fact_customer_rfm[customer_id]), 0)
+
+Segment Net Revenue =
+COALESCE(SUM(fact_customer_rfm[net_monetary]), 0)
+
+Customer Share % =
+DIVIDE(
+    [Segment Customer Count],
+    CALCULATE([Segment Customer Count], ALL(dim_rfm_segment)),
+    0
+)
+
+Revenue Share % =
+DIVIDE(
+    [Segment Net Revenue],
+    CALCULATE([Segment Net Revenue], ALL(dim_rfm_segment)),
+    0
+)
+
+// 4. Single-Order & Transaction-Grain Metrics
+Single-Order Customers =
+COALESCE(
+    CALCULATE(
+        COUNTROWS(fact_customer_rfm),
+        fact_customer_rfm[is_single_order] = 1
+    ),
+    0
+)
+
+Single-Order Customer % =
+DIVIDE([Single-Order Customers], [Total Customers], 0)
+
+Repeat Buyers =
+[Total Customers] - [Single-Order Customers]
+
+Total Orders (Transactions) =
+CALCULATE(
+    DISTINCTCOUNT(fact_transactions[invoice_no]),
+    fact_transactions[transaction_type] = "PURCHASE"
+)
+
+Transaction Gross Revenue =
+CALCULATE(
+    SUM(fact_transactions[line_total]),
+    fact_transactions[transaction_type] = "PURCHASE"
+)
+
+Transaction Refund Value =
+ABS(
+    CALCULATE(
+        SUM(fact_transactions[line_total]),
+        fact_transactions[transaction_type] = "REFUND"
+    )
+)

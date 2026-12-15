@@ -1,0 +1,7 @@
+segment_id,segment_name,priority_order,marketing_action,description
+1,Champions,1,"VIP rewards, early product access, referral incentives","Recent, frequent, highest-spending customers (R>=4, F>=4, M>=4)"
+2,Loyal Customers,2,"Upsell bundles, tiered loyalty points, exclusive previews","Steady repeat buyers with strong recency (R>=3, F>=3)"
+3,Potential Loyalists,3,Cross-sell recommendations and second/third-order coupons,"Recent 2-order buyers ready to convert to loyal tier (R>=3, F=2)"
+4,New / Single-Order Customers,4,Onboarding sequence and second-purchase welcome discount,"Recent first-time single-order buyers (R>=3, F=1)"
+5,At Risk,5,Targeted win-back campaign with personalized reactivation offer,"Previously frequent or high-spend buyers turning inactive (R<=2, F>=3 or M>=3)"
+6,Hibernating / Lost,6,Low-cost automated re-engagement or sunset suppression,"Low recency, low frequency, and low spend buyers (R<=2, F<=2, M<=2)"

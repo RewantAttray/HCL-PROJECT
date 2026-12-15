@@ -1,0 +1,851 @@
+customer_id,country
+10001,Germany
+10002,United Kingdom
+10003,United Kingdom
+10004,France
+10005,Germany
+10006,United Kingdom
+10007,India
+10008,France
+10009,United Kingdom
+10010,United Kingdom
+10011,France
+10012,United Kingdom
+10013,Spain
+10014,Spain
+10015,France
+10016,United Kingdom
+10017,Spain
+10018,United Kingdom
+10019,Netherlands
+10020,United Kingdom
+10021,France
+10022,United Kingdom
+10023,Germany
+10024,United Kingdom
+10025,Germany
+10026,Germany
+10027,Netherlands
+10028,United Kingdom
+10029,United Kingdom
+10030,United Kingdom
+10031,United Kingdom
+10032,United Kingdom
+10033,India
+10034,United Kingdom
+10035,Germany
+10036,United Kingdom
+10037,United Kingdom
+10038,India
+10039,United Kingdom
+10040,India
+10041,France
+10042,Germany
+10043,Netherlands
+10044,Germany
+10045,Germany
+10046,Germany
+10047,Spain
+10048,United Kingdom
+10049,United Kingdom
+10050,India
+10051,France
+10052,United Kingdom
+10053,Germany
+10054,United Kingdom
+10055,Germany
+10056,India
+10057,Germany
+10058,United Kingdom
+10059,United Kingdom
+10060,United Kingdom
+10061,United Kingdom
+10062,United Kingdom
+10063,Netherlands
+10064,United Kingdom
+10065,United Kingdom
+10066,Germany
+10067,United Kingdom
+10068,France
+10069,France
+10070,Spain
+10071,Spain
+10072,Spain
+10073,Netherlands
+10074,France
+10075,United Kingdom
+10076,United Kingdom
+10077,United Kingdom
+10078,United Kingdom
+10079,United Kingdom
+10080,United Kingdom
+10081,Germany
+10082,United Kingdom
+10083,United Kingdom
+10084,United Kingdom
+10085,United Kingdom
+10086,United Kingdom
+10087,United Kingdom
+10088,United Kingdom
+10089,Netherlands
+10090,United Kingdom
+10091,France
+10092,United Kingdom
+10093,United Kingdom
+10094,Germany
+10095,United Kingdom
+10096,United Kingdom
+10097,United Kingdom
+10098,United Kingdom
+10099,India
+10100,United Kingdom
+10101,Netherlands
+10102,United Kingdom
+10103,France
+10104,Netherlands
+10105,United Kingdom
+10106,United Kingdom
+10107,India
+10108,United Kingdom
+10109,Germany
+10110,United Kingdom
+10111,United Kingdom
+10112,United Kingdom
+10113,United Kingdom
+10114,Spain
+10115,France
+10116,France
+10117,United Kingdom
+10118,Germany
+10119,Germany
+10120,Germany
+10121,United Kingdom
+10122,United Kingdom
+10123,France
+10124,Netherlands
+10125,United Kingdom
+10126,Germany
+10127,Netherlands
+10128,Germany
+10129,United Kingdom
+10130,United Kingdom
+10131,United Kingdom
+10132,United Kingdom
+10133,France
+10134,United Kingdom
+10135,United Kingdom
+10136,United Kingdom
+10137,United Kingdom
+10138,United Kingdom
+10139,United Kingdom
+10140,India
+10141,United Kingdom
+10142,Germany
+10143,United Kingdom
+10144,France
+10145,United Kingdom
+10146,Netherlands
+10147,France
+10148,United Kingdom
+10149,United Kingdom
+10150,Netherlands
+10151,Spain
+10152,United Kingdom
+10153,Germany
+10154,United Kingdom
+10155,Germany
+10156,Germany
+10157,United Kingdom
+10158,United Kingdom
+10159,United Kingdom
+10160,Germany
+10161,France
+10162,India
+10163,Netherlands
+10164,France
+10165,Germany
+10166,Germany
+10167,India
+10168,United Kingdom
+10169,France
+10170,United Kingdom
+10171,France
+10172,United Kingdom
+10173,United Kingdom
+10174,India
+10175,United Kingdom
+10176,Germany
+10177,United Kingdom
+10178,Germany
+10179,United Kingdom
+10180,France
+10181,France
+10182,India
+10183,India
+10184,Germany
+10185,United Kingdom
+10186,United Kingdom
+10187,Germany
+10188,United Kingdom
+10189,United Kingdom
+10190,United Kingdom
+10191,United Kingdom
+10192,France
+10193,United Kingdom
+10194,India
+10195,India
+10196,United Kingdom
+10197,France
+10198,United Kingdom
+10199,India
+10200,United Kingdom
+10201,India
+10202,United Kingdom
+10203,United Kingdom
+10204,Germany
+10205,United Kingdom
+10206,United Kingdom
+10207,United Kingdom
+10208,United Kingdom
+10209,United Kingdom
+10210,Germany
+10211,United Kingdom
+10212,United Kingdom
+10213,France
+10214,United Kingdom
+10215,United Kingdom
+10216,United Kingdom
+10217,Germany
+10218,Germany
+10219,United Kingdom
+10220,United Kingdom
+10221,Germany
+10222,United Kingdom
+10223,India
+10224,United Kingdom
+10225,United Kingdom
+10226,United Kingdom
+10227,United Kingdom
+10228,United Kingdom
+10229,Germany
+10230,United Kingdom
+10231,India
+10232,United Kingdom
+10233,United Kingdom
+10234,United Kingdom
+10235,United Kingdom
+10236,France
+10237,United Kingdom
+10238,United Kingdom
+10239,United Kingdom
+10240,India
+10241,United Kingdom
+10242,United Kingdom
+10243,United Kingdom
+10244,United Kingdom
+10245,United Kingdom
+10246,United Kingdom
+10247,United Kingdom
+10248,United Kingdom
+10249,United Kingdom
+10250,France
+10251,United Kingdom
+10252,United Kingdom
+10253,United Kingdom
+10254,Germany
+10255,Germany
+10256,Spain
+10257,United Kingdom
+10258,United Kingdom
+10259,United Kingdom
+10260,Germany
+10261,Germany
+10262,Netherlands
+10263,United Kingdom
+10264,Netherlands
+10265,France
+10266,United Kingdom
+10267,Germany
+10268,Netherlands
+10269,India
+10270,United Kingdom
+10271,United Kingdom
+10272,Netherlands
+10273,United Kingdom
+10274,France
+10275,United Kingdom
+10276,United Kingdom
+10277,United Kingdom
+10278,United Kingdom
+10279,France
+10280,India
+10281,United Kingdom
+10282,United Kingdom
+10283,United Kingdom
+10284,United Kingdom
+10285,United Kingdom
+10286,Germany
+10287,United Kingdom
+10288,United Kingdom
+10289,United Kingdom
+10290,Germany
+10291,India
+10292,United Kingdom
+10293,United Kingdom
+10294,France
+10295,United Kingdom
+10296,France
+10297,United Kingdom
+10298,United Kingdom
+10299,India
+10300,India
+10301,Germany
+10302,United Kingdom
+10303,United Kingdom
+10304,France
+10305,United Kingdom
+10306,France
+10307,United Kingdom
+10308,France
+10309,United Kingdom
+10310,Germany
+10311,India
+10312,United Kingdom
+10313,United Kingdom
+10314,United Kingdom
+10315,United Kingdom
+10316,United Kingdom
+10317,Germany
+10318,Germany
+10319,Germany
+10320,United Kingdom
+10321,United Kingdom
+10322,Germany
+10323,United Kingdom
+10324,United Kingdom
+10325,France
+10326,Spain
+10327,Spain
+10328,United Kingdom
+10329,United Kingdom
+10330,United Kingdom
+10331,Germany
+10332,United Kingdom
+10333,United Kingdom
+10334,United Kingdom
+10335,United Kingdom
+10336,Germany
+10337,United Kingdom
+10338,United Kingdom
+10339,United Kingdom
+10340,Spain
+10341,United Kingdom
+10342,Spain
+10343,United Kingdom
+10344,United Kingdom
+10345,United Kingdom
+10346,France
+10347,United Kingdom
+10348,United Kingdom
+10349,United Kingdom
+10350,India
+10351,France
+10352,France
+10353,India
+10354,France
+10355,United Kingdom
+10356,India
+10357,United Kingdom
+10358,United Kingdom
+10359,United Kingdom
+10360,United Kingdom
+10361,United Kingdom
+10362,France
+10363,Germany
+10364,United Kingdom
+10365,United Kingdom
+10366,United Kingdom
+10367,United Kingdom
+10368,France
+10369,United Kingdom
+10370,Germany
+10371,France
+10372,United Kingdom
+10373,United Kingdom
+10374,United Kingdom
+10375,United Kingdom
+10376,United Kingdom
+10377,France
+10378,United Kingdom
+10379,India
+10380,United Kingdom
+10381,Germany
+10382,India
+10383,Netherlands
+10384,India
+10385,United Kingdom
+10386,United Kingdom
+10387,United Kingdom
+10388,France
+10389,United Kingdom
+10390,United Kingdom
+10391,United Kingdom
+10392,United Kingdom
+10393,France
+10394,United Kingdom
+10395,United Kingdom
+10396,United Kingdom
+10397,United Kingdom
+10398,United Kingdom
+10399,United Kingdom
+10400,United Kingdom
+10401,France
+10402,United Kingdom
+10403,United Kingdom
+10404,Netherlands
+10405,United Kingdom
+10406,United Kingdom
+10407,Netherlands
+10408,United Kingdom
+10409,United Kingdom
+10410,United Kingdom
+10411,France
+10412,Spain
+10413,United Kingdom
+10414,United Kingdom
+10415,Germany
+10416,United Kingdom
+10417,United Kingdom
+10418,India
+10419,Spain
+10420,United Kingdom
+10421,United Kingdom
+10422,Netherlands
+10423,Germany
+10424,United Kingdom
+10425,United Kingdom
+10426,United Kingdom
+10427,Germany
+10428,United Kingdom
+10429,United Kingdom
+10430,United Kingdom
+10431,United Kingdom
+10432,United Kingdom
+10433,United Kingdom
+10434,Germany
+10435,United Kingdom
+10436,United Kingdom
+10437,United Kingdom
+10438,India
+10439,United Kingdom
+10440,United Kingdom
+10441,Netherlands
+10442,United Kingdom
+10443,France
+10444,France
+10445,Germany
+10446,India
+10447,United Kingdom
+10448,United Kingdom
+10449,Germany
+10450,Spain
+10451,United Kingdom
+10452,United Kingdom
+10453,United Kingdom
+10454,United Kingdom
+10455,Germany
+10456,United Kingdom
+10457,France
+10458,United Kingdom
+10459,United Kingdom
+10460,United Kingdom
+10461,Germany
+10462,United Kingdom
+10463,United Kingdom
+10464,Germany
+10465,United Kingdom
+10466,United Kingdom
+10467,United Kingdom
+10468,United Kingdom
+10469,United Kingdom
+10470,United Kingdom
+10471,United Kingdom
+10472,United Kingdom
+10473,United Kingdom
+10474,United Kingdom
+10475,United Kingdom
+10476,United Kingdom
+10477,United Kingdom
+10478,France
+10479,United Kingdom
+10480,United Kingdom
+10481,United Kingdom
+10482,United Kingdom
+10483,Germany
+10484,United Kingdom
+10485,United Kingdom
+10486,France
+10487,United Kingdom
+10488,United Kingdom
+10489,France
+10490,India
+10491,India
+10492,Germany
+10493,United Kingdom
+10494,United Kingdom
+10495,Netherlands
+10496,India
+10497,United Kingdom
+10498,United Kingdom
+10499,United Kingdom
+10500,Germany
+10501,United Kingdom
+10502,India
+10503,United Kingdom
+10504,India
+10505,Spain
+10506,United Kingdom
+10507,Spain
+10508,Spain
+10509,United Kingdom
+10510,Germany
+10511,India
+10512,United Kingdom
+10513,United Kingdom
+10514,Netherlands
+10515,United Kingdom
+10516,United Kingdom
+10517,Germany
+10518,United Kingdom
+10519,United Kingdom
+10520,United Kingdom
+10521,United Kingdom
+10522,Germany
+10523,United Kingdom
+10524,Germany
+10525,Germany
+10526,Netherlands
+10527,United Kingdom
+10528,Germany
+10529,United Kingdom
+10530,United Kingdom
+10531,United Kingdom
+10532,United Kingdom
+10533,United Kingdom
+10534,United Kingdom
+10535,United Kingdom
+10536,United Kingdom
+10537,United Kingdom
+10538,United Kingdom
+10539,France
+10540,France
+10541,United Kingdom
+10542,United Kingdom
+10543,United Kingdom
+10544,United Kingdom
+10545,Netherlands
+10546,France
+10547,United Kingdom
+10548,United Kingdom
+10549,United Kingdom
+10550,United Kingdom
+10551,United Kingdom
+10552,Netherlands
+10553,United Kingdom
+10554,United Kingdom
+10555,India
+10556,United Kingdom
+10557,United Kingdom
+10558,Germany
+10559,United Kingdom
+10560,United Kingdom
+10561,United Kingdom
+10562,United Kingdom
+10563,Germany
+10564,United Kingdom
+10565,United Kingdom
+10566,United Kingdom
+10567,United Kingdom
+10568,United Kingdom
+10569,Germany
+10570,United Kingdom
+10571,India
+10572,United Kingdom
+10573,India
+10574,United Kingdom
+10575,Netherlands
+10576,United Kingdom
+10577,United Kingdom
+10578,United Kingdom
+10579,Germany
+10580,India
+10581,Spain
+10582,United Kingdom
+10583,United Kingdom
+10584,India
+10585,United Kingdom
+10586,United Kingdom
+10587,United Kingdom
+10588,United Kingdom
+10589,United Kingdom
+10590,United Kingdom
+10591,United Kingdom
+10592,Germany
+10593,India
+10594,Spain
+10595,United Kingdom
+10596,United Kingdom
+10597,United Kingdom
+10598,Germany
+10599,United Kingdom
+10600,Spain
+10601,Spain
+10602,Germany
+10603,United Kingdom
+10604,United Kingdom
+10605,United Kingdom
+10606,United Kingdom
+10607,Netherlands
+10608,France
+10609,United Kingdom
+10610,United Kingdom
+10611,India
+10612,France
+10613,Germany
+10614,United Kingdom
+10615,Germany
+10616,United Kingdom
+10617,Spain
+10618,United Kingdom
+10619,Germany
+10620,Netherlands
+10621,Germany
+10622,United Kingdom
+10623,United Kingdom
+10624,France
+10625,Germany
+10626,Germany
+10627,United Kingdom
+10628,United Kingdom
+10629,United Kingdom
+10630,Germany
+10631,Germany
+10632,United Kingdom
+10633,United Kingdom
+10634,Netherlands
+10635,United Kingdom
+10636,United Kingdom
+10637,United Kingdom
+10638,United Kingdom
+10639,United Kingdom
+10640,United Kingdom
+10641,Germany
+10642,United Kingdom
+10643,United Kingdom
+10644,Germany
+10645,India
+10646,Spain
+10647,United Kingdom
+10648,Spain
+10649,United Kingdom
+10650,United Kingdom
+10651,United Kingdom
+10652,United Kingdom
+10653,India
+10654,United Kingdom
+10655,Netherlands
+10656,United Kingdom
+10657,United Kingdom
+10658,France
+10659,Netherlands
+10660,United Kingdom
+10661,United Kingdom
+10662,United Kingdom
+10663,United Kingdom
+10664,Germany
+10665,United Kingdom
+10666,Germany
+10667,France
+10668,India
+10669,Germany
+10670,Germany
+10671,France
+10672,United Kingdom
+10673,France
+10674,United Kingdom
+10675,United Kingdom
+10676,United Kingdom
+10677,United Kingdom
+10678,United Kingdom
+10679,India
+10680,Spain
+10681,United Kingdom
+10682,United Kingdom
+10683,Germany
+10684,Germany
+10685,United Kingdom
+10686,United Kingdom
+10687,India
+10688,France
+10689,United Kingdom
+10690,United Kingdom
+10691,United Kingdom
+10692,United Kingdom
+10693,Germany
+10694,France
+10695,India
+10696,India
+10697,Spain
+10698,Spain
+10699,United Kingdom
+10700,United Kingdom
+10701,United Kingdom
+10702,United Kingdom
+10703,United Kingdom
+10704,India
+10705,United Kingdom
+10706,United Kingdom
+10707,United Kingdom
+10708,United Kingdom
+10709,United Kingdom
+10710,Germany
+10711,Spain
+10712,Germany
+10713,United Kingdom
+10714,United Kingdom
+10715,United Kingdom
+10716,United Kingdom
+10717,Netherlands
+10718,United Kingdom
+10719,India
+10720,United Kingdom
+10721,United Kingdom
+10722,United Kingdom
+10723,United Kingdom
+10724,United Kingdom
+10725,United Kingdom
+10726,Germany
+10727,United Kingdom
+10728,United Kingdom
+10729,United Kingdom
+10730,United Kingdom
+10731,India
+10732,France
+10733,United Kingdom
+10734,Germany
+10735,Spain
+10736,United Kingdom
+10737,United Kingdom
+10738,India
+10739,Germany
+10740,Germany
+10741,France
+10742,United Kingdom
+10743,United Kingdom
+10744,United Kingdom
+10745,United Kingdom
+10746,United Kingdom
+10747,Netherlands
+10748,United Kingdom
+10749,United Kingdom
+10750,United Kingdom
+10751,Germany
+10752,France
+10753,United Kingdom
+10754,Spain
+10755,United Kingdom
+10756,United Kingdom
+10757,India
+10758,France
+10759,United Kingdom
+10760,France
+10761,United Kingdom
+10762,United Kingdom
+10763,United Kingdom
+10764,France
+10765,Germany
+10766,United Kingdom
+10767,Netherlands
+10768,United Kingdom
+10769,India
+10770,United Kingdom
+10771,Germany
+10772,United Kingdom
+10773,United Kingdom
+10774,Germany
+10775,United Kingdom
+10776,United Kingdom
+10777,France
+10778,Germany
+10779,Germany
+10780,United Kingdom
+10781,United Kingdom
+10782,United Kingdom
+10783,Germany
+10784,Spain
+10785,United Kingdom
+10786,United Kingdom
+10787,Germany
+10788,United Kingdom
+10789,United Kingdom
+10790,Germany
+10791,India
+10792,United Kingdom
+10793,Germany
+10794,Spain
+10795,Germany
+10796,United Kingdom
+10797,United Kingdom
+10798,United Kingdom
+10799,United Kingdom
+10800,United Kingdom
+10801,United Kingdom
+10802,United Kingdom
+10803,United Kingdom
+10804,United Kingdom
+10805,Spain
+10806,Netherlands
+10807,Germany
+10808,Germany
+10809,Germany
+10810,United Kingdom
+10811,United Kingdom
+10812,United Kingdom
+10813,United Kingdom
+10814,United Kingdom
+10815,United Kingdom
+10816,Spain
+10817,United Kingdom
+10818,United Kingdom
+10819,France
+10820,United Kingdom
+10821,France
+10822,United Kingdom
+10823,United Kingdom
+10824,United Kingdom
+10825,United Kingdom
+10826,United Kingdom
+10827,United Kingdom
+10828,United Kingdom
+10829,United Kingdom
+10830,United Kingdom
+10831,France
+10832,United Kingdom
+10833,Germany
+10834,United Kingdom
+10835,United Kingdom
+10836,United Kingdom
+10837,United Kingdom
+10838,Netherlands
+10839,France
+10840,United Kingdom
+10841,France
+10842,Germany
+10843,United Kingdom
+10844,United Kingdom
+10845,United Kingdom
+10846,United Kingdom
+10847,United Kingdom
+10848,United Kingdom
+10849,United Kingdom
+10850,Germany
