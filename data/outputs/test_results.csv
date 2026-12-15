@@ -1,0 +1,14 @@
+test_case_id,description,status,detail
+TC01,Missing values logged and clean tables null-free,PASS,Verified
+TC02,Duplicate rows quarantined and unique CustomerIDs,PASS,Verified
+TC03,Invalid dates logged and valid dates parsed,PASS,Verified
+TC04,Invalid/negative prices logged and net Monetary >= 0,PASS,Verified
+TC05,Zero silent drops (raw = clean + refunds + excluded),PASS,Verified
+TC06,Single-order customers (F=1) retained and scored,PASS,Verified
+TC07,Refund transactions separated and reconciled,PASS,Verified
+TC08,Tied RFM scores produce identical deterministic segment,PASS,Verified
+TC09,Empty customer segments preserved with 0 count/revenue,PASS,Verified
+TC10,Malformed/invalid CustomerIDs quarantined,PASS,Verified
+TC11,100% segment assignment completeness & revenue sum,PASS,Verified
+TC12,"Python, SQLite, and Power BI source reconciliation",PASS,Verified
+TC13,20-customer manual verification & Excel workbook match,PASS,Verified
